@@ -1,39 +1,39 @@
 {
   "data": "2026-12-14",
-  "atualizadoEm": "2026-12-14T09:30:00",
+  "atualizadoEm": "2026-12-14T22:44:00",
   "apostas": [
     {
       "id": 1,
-      "liga": "Liga Portugal",
-      "jogo": "Benfica vs Sporting",
-      "hora": "20:30",
-      "mercado": "Resultado final",
-      "tip": "Benfica ou empate",
-      "odd": 1.45,
-      "confianca": 4,
-      "analise": "Em casa o Benfica leva 8 jogos sem perder e o Sporting chega com baixas na defesa."
+      "liga": "Serie A",
+      "jogo": "Juventus vs Monza",
+      "hora": "19:45",
+      "mercado": "Golos",
+      "tip": "Mais de 1.5 golos",
+      "odd": 1.20,
+      "confianca": 5,
+      "analise": "Probabilidade estimada de 89% pelo modelo, com base nas estatísticas das duas equipas."
     },
     {
       "id": 2,
-      "liga": "Premier League",
-      "jogo": "Arsenal vs Chelsea",
-      "hora": "17:30",
+      "liga": "La Liga",
+      "jogo": "Espanyol vs Celta de Vigo",
+      "hora": "20:00",
       "mercado": "Golos",
-      "tip": "Mais de 1.5 golos",
-      "odd": 1.38,
-      "confianca": 5,
-      "analise": "Os últimos 7 jogos do Arsenal em casa tiveram pelo menos 2 golos."
+      "tip": "Menos de 2.5 golos",
+      "odd": 1.60,
+      "confianca": 4,
+      "analise": "Probabilidade estimada de 76% pelo modelo, com base nas estatísticas das duas equipas."
     },
     {
       "id": 3,
-      "liga": "La Liga",
-      "jogo": "Barcelona vs Sevilla",
-      "hora": "21:00",
-      "mercado": "Ambas marcam",
-      "tip": "Barcelona vence",
-      "odd": 1.62,
-      "confianca": 3,
-      "analise": "O Barcelona ganhou 6 dos últimos 7 em casa. O Sevilla costuma sofrer cedo."
+      "liga": "Premier League",
+      "jogo": "Hull City vs Tottenham",
+      "hora": "20:00",
+      "mercado": "Golos",
+      "tip": "Menos de 3.5 golos",
+      "odd": 1.30,
+      "confianca": 5,
+      "analise": "Probabilidade estimada de 88% pelo modelo, com base nas estatísticas das duas equipas."
     }
   ]
 }
