@@ -67,10 +67,9 @@ section{padding:88px 0}
 .stars{display:flex;gap:3px;color:var(--sun)}.stars .off{color:var(--line)}
 .pick p{color:var(--mut);font-size:15px;flex:1}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;font-weight:700;font-size:13px}
-.pill.pend{background:rgba(255,201,60,.22);color:#9A6B00}
 .pill.ok{background:rgba(18,184,134,.16);color:#0A8A63}
 .pill.no{background:rgba(255,90,95,.16);color:#D63A40}
-@media(prefers-color-scheme:dark){.pill.pend{color:var(--sun)}.pill.ok{color:#3EE0B0}.pill.no{color:#FF8A8E}}
+@media(prefers-color-scheme:dark){.pill.ok{color:#3EE0B0}.pill.no{color:#FF8A8E}}
 .combo{margin-top:26px;background:var(--ink);color:var(--bg);border-radius:var(--r);padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .combo .num{font-size:34px;color:var(--sun)}
 .upd{margin-top:18px;color:var(--mut);font-size:14px}
@@ -235,8 +234,7 @@ function renderPicks(h){
    <div class="meta"><span>${esc(p.mercado)}</span></div>
    <div class="tipbox"><div><span>Aposta</span><strong>${esc(p.tip)}</strong></div><div class="odd">${Number(p.odd).toFixed(2)}</div></div>
    <div class="stars" aria-label="Confiança ${p.confianca} de 5">${[1,2,3,4,5].map(i=>ic('star','fill '+(i>p.confianca?'off':''))).join('')}</div>
-   <p>${esc(p.analise)}</p>
-   <span class="pill pend">${ic('clock')} Por decorrer</span></div></article>`).join('');
+   <p>${esc(p.analise)}</p></div></article>`).join('');
  document.querySelectorAll('.nn').forEach(e=>e.textContent=a.length);document.querySelectorAll('.nw').forEach(e=>e.textContent=NW[a.length]||a.length);
  const tot=a.reduce((x,p)=>x*Number(p.odd),1);
  $('#combo').innerHTML=`<div><strong>Odd combinada das ${a.length} apostas</strong><br><span style="opacity:.75;font-size:14px">Só ganha se as ${a.length} acertarem</span></div><div class="num">${a.length?tot.toFixed(2):'–'}</div>`;
