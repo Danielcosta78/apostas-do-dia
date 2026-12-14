@@ -1,0 +1,16 @@
+{
+  "historico": [
+    { "data": "2026-12-13", "liga": "Serie A", "jogo": "Inter vs Roma", "tip": "Inter vence", "odd": 1.55, "resultado": "acerto", "placar": "2-0" },
+    { "data": "2026-12-13", "liga": "Bundesliga", "jogo": "Dortmund vs Leipzig", "tip": "Mais de 2.5 golos", "odd": 1.60, "resultado": "acerto", "placar": "3-2" },
+    { "data": "2026-12-13", "liga": "Ligue 1", "jogo": "PSG vs Lyon", "tip": "PSG vence", "odd": 1.35, "resultado": "falhou", "placar": "1-1" },
+    { "data": "2026-12-12", "liga": "Liga Portugal", "jogo": "Porto vs Braga", "tip": "Porto ou empate", "odd": 1.40, "resultado": "acerto", "placar": "2-1" },
+    { "data": "2026-12-12", "liga": "Premier League", "jogo": "Liverpool vs Everton", "tip": "Mais de 1.5 golos", "odd": 1.30, "resultado": "acerto", "placar": "3-0" },
+    { "data": "2026-12-12", "liga": "La Liga", "jogo": "Atlético vs Valencia", "tip": "Atlético vence", "odd": 1.50, "resultado": "acerto", "placar": "2-0" },
+    { "data": "2026-12-11", "liga": "Eredivisie", "jogo": "Ajax vs PSV", "tip": "Ambas marcam", "odd": 1.65, "resultado": "falhou", "placar": "0-2" },
+    { "data": "2026-12-11", "liga": "Serie A", "jogo": "Milan vs Napoli", "tip": "Menos de 3.5 golos", "odd": 1.33, "resultado": "acerto", "placar": "1-1" },
+    { "data": "2026-12-11", "liga": "Premier League", "jogo": "Man City vs Villa", "tip": "Man City vence", "odd": 1.40, "resultado": "acerto", "placar": "3-1" },
+    { "data": "2026-12-10", "liga": "Liga Portugal", "jogo": "Sporting vs Guimarães", "tip": "Sporting vence", "odd": 1.28, "resultado": "acerto", "placar": "2-0" },
+    { "data": "2026-12-10", "liga": "La Liga", "jogo": "Real Madrid vs Betis", "tip": "Mais de 2.5 golos", "odd": 1.58, "resultado": "falhou", "placar": "1-0" },
+    { "data": "2026-12-10", "liga": "Bundesliga", "jogo": "Bayern vs Stuttgart", "tip": "Bayern vence", "odd": 1.25, "resultado": "acerto", "placar": "4-1" }
+  ]
+}
