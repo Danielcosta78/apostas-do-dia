@@ -2,6 +2,7 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tips do Dia – 3 apostas desportivas por dia</title>
 <meta name="description" content="Três apostas desportivas escolhidas todos os dias, com análise e histórico público de acertos e falhas.">
@@ -96,6 +97,8 @@ section{padding:88px 0}
 .hr:first-child{border-top:0}
 .hr.th{background:var(--bg);font-weight:700;font-size:13px;color:var(--mut)}
 .hr small{display:block;color:var(--mut)}
+.hr .c-r{white-space:nowrap;justify-self:end}
+.chips{display:none}.chips i{font:600 13px Figtree;font-style:normal;background:var(--bg);border-radius:8px;padding:4px 10px;color:var(--mut)}
 .empty{padding:30px;text-align:center;color:var(--mut)}
 /* faq */
 details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
@@ -114,8 +117,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .hero .wrap,.picks,.grid3,.sgrid{grid-template-columns:1fr}
  .sgrid{grid-template-columns:1fr 1fr}.links{display:none}
  .hero .wrap{padding-top:56px;padding-bottom:64px}section{padding:64px 0}
- .hr{grid-template-columns:1fr auto;gap:4px 12px}.hr.th{display:none}
- .hr .c-liga,.hr .c-odd,.hr .c-pl{display:none}
+ .hr{grid-template-columns:1fr auto;grid-template-areas:"d r" "j j" "t t";gap:8px 12px;padding:18px 20px}
+ .hr.th{display:none}.hr.th+.hr{border-top:0}
+ .hr .c-d{grid-area:d;color:var(--mut);font-size:14px;align-self:center}
+ .hr .c-r{grid-area:r}
+ .hr .c-j{grid-area:j;font-size:17px}
+ .hr .c-t{grid-area:t;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mut)}
+ .hr .c-odd,.hr .c-pl{display:none}
+ .chips{display:inline-flex;gap:6px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -143,7 +152,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <nav><div class="wrap">
  <a class="logo" href="#top"><i><svg class="ic"><use href="#i-target"/></svg></i>Tips do Dia</a>
  <div class="links"><a href="#hoje">Apostas de hoje</a><a href="#resultados">Resultados</a><a href="#como">Como funciona</a><a href="#historico">Histórico</a><a href="#faq">Perguntas</a></div>
- <a class="btn sm" href="#hoje">Ver as <span class="nn">3</span> de hoje</a>
+ <a class="btn sm" href="#hoje"><span>Ver as <span class="nn">3</span> de hoje</span></a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -212,7 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
- <div class="final"><h2>As apostas de hoje já estão disponíveis</h2><p>Vê as três escolhas, lê a análise e decide com calma.</p><a class="btn sun" href="#hoje"><svg class="ic"><use href="#i-target"/></svg>Ver as <span class="nn">3</span> de hoje</a></div>
+ <div class="final"><h2>As apostas de hoje já estão disponíveis</h2><p>Vê as três escolhas, lê a análise e decide com calma.</p><a class="btn sun" href="#hoje"><svg class="ic"><use href="#i-target"/></svg><span>Ver as <span class="nn">3</span> de hoje</span></a></div>
  <div class="warn"><svg class="ic"><use href="#i-warn"/></svg><p><strong>Jogo responsável.</strong> As apostas envolvem risco e não garantem ganhos. Destina-se apenas a maiores de 18 anos. Se sentires que o jogo é um problema, procura ajuda profissional.</p></div>
 </div></section>
 
@@ -260,9 +269,9 @@ function renderHist(f){
  const l=HIST.filter(x=>f==='todos'||x.resultado===f);
  const head=`<div class="hr th"><span>Data</span><span>Jogo</span><span>Aposta</span><span class="c-odd">Odd</span><span class="c-pl">Placar</span><span>Resultado</span></div>`;
  $('#hist').innerHTML=head+(l.length?l.map(x=>{const ok=x.resultado==='acerto';return `<div class="hr">
-  <span>${fmtD(x.data)}</span><span><strong>${esc(x.jogo)}</strong><small class="c-liga">${esc(x.liga)}</small></span>
-  <span>${esc(x.tip)}</span><span class="c-odd">${Number(x.odd).toFixed(2)}</span><span class="c-pl">${esc(x.placar||'–')}</span>
-  <span class="pill ${ok?'ok':'no'}">${ic(ok?'check':'x')} ${ok?'Acerto':'Falhou'}</span></div>`}).join(''):'<div class="empty">Sem apostas neste filtro.</div>');
+  <span class="c-d">${fmtD(x.data)}</span><span class="c-j"><strong>${esc(x.jogo)}</strong><small>${esc(x.liga)}</small></span>
+  <span class="c-t">${esc(x.tip)}<span class="chips"><i>Odd ${Number(x.odd).toFixed(2)}</i><i>${esc(x.placar||'–')}</i></span></span><span class="c-odd">${Number(x.odd).toFixed(2)}</span><span class="c-pl">${esc(x.placar||'–')}</span>
+  <span class="c-r pill ${ok?'ok':'no'}">${ic(ok?'check':'x')} ${ok?'Acerto':'Falhou'}</span></div>`}).join(''):'<div class="empty">Sem apostas neste filtro.</div>');
 }
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist(b.dataset.f)});
