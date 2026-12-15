@@ -2,84 +2,84 @@
   "historico": [
     {
       "data": "2026-12-14",
-      "liga": "Serie A",
       "jogo": "Juventus vs Monza",
-      "tip": "Mais de 1.5 golos",
+      "liga": "Serie A",
       "odd": 1.2,
+      "placar": "1-2",
       "resultado": "acerto",
-      "placar": "1-2"
+      "tip": "Mais de 1.5 golos"
     },
     {
       "data": "2026-12-14",
-      "liga": "La Liga",
       "jogo": "Espanyol vs Celta de Vigo",
-      "tip": "Menos de 2.5 golos",
+      "liga": "La Liga",
       "odd": 1.6,
+      "placar": "1-1",
       "resultado": "acerto",
-      "placar": "1-1"
+      "tip": "Menos de 2.5 golos"
     },
     {
       "data": "2026-12-14",
-      "liga": "Premier League",
       "jogo": "Hull City vs Tottenham",
-      "tip": "Menos de 3.5 golos",
-      "odd": 1.3,
-      "resultado": "acerto",
-      "placar": "2-0"
-    },
-    {
-      "data": "2026-12-13",
       "liga": "Premier League",
+      "odd": 1.3,
+      "placar": "2-0",
+      "resultado": "acerto",
+      "tip": "Menos de 3.5 golos"
+    },
+    {
+      "data": "2026-12-13",
       "jogo": "Arsenal vs Bournemouth",
-      "tip": "Mais de 1.5 golos",
+      "liga": "Premier League",
       "odd": 1.23,
+      "placar": "4-1",
       "resultado": "acerto",
-      "placar": "4-1"
+      "tip": "Mais de 1.5 golos"
     },
     {
       "data": "2026-12-13",
-      "liga": "Bundesliga",
       "jogo": "Hoffenheim vs Bayern München",
-      "tip": "Menos de 4.5 golos",
+      "liga": "Bundesliga",
       "odd": 1.4,
+      "placar": "3-1",
       "resultado": "acerto",
-      "placar": "3-1"
+      "tip": "Menos de 4.5 golos"
     },
     {
       "data": "2026-12-13",
-      "liga": "Eredivisie",
       "jogo": "Ajax vs Cambuur",
-      "tip": "Cambuur marca",
+      "liga": "Eredivisie",
       "odd": 1.35,
+      "placar": "2-1",
       "resultado": "acerto",
-      "placar": "2-1"
+      "tip": "Cambuur marca"
     },
     {
       "data": "2026-12-12",
-      "liga": "Liga Venezuela",
       "jogo": "Carabobo vs Deportivo Táchira",
-      "tip": "Mais de 1.5 golos",
+      "liga": "Liga Venezuela",
       "odd": 1.33,
+      "placar": "1-1",
       "resultado": "acerto",
-      "placar": "1-1"
+      "tip": "Mais de 1.5 golos"
     },
     {
       "data": "2026-12-12",
-      "liga": "Liga Argentina",
       "jogo": "Rosario Central vs River Plate",
-      "tip": "Menos de 2.5 golos",
+      "liga": "Liga Argentina",
       "odd": 1.55,
+      "placar": "0-0",
       "resultado": "acerto",
-      "placar": "0-0"
+      "tip": "Menos de 2.5 golos"
     },
     {
       "data": "2026-12-12",
-      "liga": "Liga Equador",
       "jogo": "Delfín vs Técnico Universitario",
-      "tip": "Menos de 2.5 golos",
+      "liga": "Liga Equador",
       "odd": 2.15,
+      "placar": "1-0",
       "resultado": "acerto",
-      "placar": "1-0"
+      "tip": "Menos de 2.5 golos"
     }
   ]
 }
