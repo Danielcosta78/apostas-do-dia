@@ -1,5 +1,39 @@
 {
-  "data": "2026-12-15",
-  "atualizadoEm": "2026-12-15T09:42:15",
-  "apostas": []
+  "apostas": [
+    {
+      "analise": "Probabilidade estimada de 89% pelo modelo.",
+      "confianca": 5,
+      "hora": "19:45",
+      "id": 1,
+      "jogo": "Juventus vs Monza",
+      "liga": "Serie A",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.2,
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "analise": "Probabilidade estimada de 76% pelo modelo.",
+      "confianca": 4,
+      "hora": "20:00",
+      "id": 2,
+      "jogo": "Espanyol vs Celta de Vigo",
+      "liga": "La Liga",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.6,
+      "tip": "Menos de 2.5 golos"
+    },
+    {
+      "analise": "Probabilidade estimada de 88% pelo modelo.",
+      "confianca": 5,
+      "hora": "20:00",
+      "id": 3,
+      "jogo": "Hull City vs Tottenham",
+      "liga": "Premier League",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.3,
+      "tip": "Menos de 3.5 golos"
+    }
+  ],
+  "atualizadoEm": "2026-12-14T11:14:00",
+  "data": "2026-12-14"
 }
