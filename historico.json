@@ -89,6 +89,24 @@
       "placar": "1-1",
       "resultado": "acerto",
       "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-12",
+      "jogo": "Rosario Central vs River Plate",
+      "liga": "Liga Argentina",
+      "odd": 1.55,
+      "placar": "0-0",
+      "resultado": "acerto",
+      "tip": "Menos de 2.5 golos"
+    },
+    {
+      "data": "2026-12-12",
+      "jogo": "Delfin SC vs Tecnico Universitario",
+      "liga": "Liga Equador",
+      "odd": 2.15,
+      "placar": "1-0",
+      "resultado": "acerto",
+      "tip": "Menos de 2.5 golos"
     }
   ]
 }
