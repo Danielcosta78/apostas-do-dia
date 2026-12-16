@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-15",
+      "jogo": "Manchester City vs Bradford City",
+      "liga": "EFL Cup",
+      "odd": 1.23,
+      "placar": "5-0",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-15",
+      "jogo": "Real Zaragoza vs Barcelona",
+      "liga": "Copa del Rey",
+      "odd": 1.16,
+      "placar": "0-3",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-15",
+      "jogo": "Bolonha vs US Palermo",
+      "liga": "Taça de Itália",
+      "odd": 1.23,
+      "placar": "1-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-14",
       "jogo": "Juventus vs Monza",
       "liga": "Serie A",
@@ -62,24 +89,6 @@
       "placar": "1-1",
       "resultado": "acerto",
       "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-12",
-      "jogo": "Rosario Central vs River Plate",
-      "liga": "Liga Argentina",
-      "odd": 1.55,
-      "placar": "0-0",
-      "resultado": "acerto",
-      "tip": "Menos de 2.5 golos"
-    },
-    {
-      "data": "2026-12-12",
-      "jogo": "Delfín vs Técnico Universitario",
-      "liga": "Liga Equador",
-      "odd": 2.15,
-      "placar": "1-0",
-      "resultado": "acerto",
-      "tip": "Menos de 2.5 golos"
     }
   ]
 }

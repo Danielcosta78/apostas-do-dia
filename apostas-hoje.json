@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Taça da Liga inglesa: o Manchester City é muito favorito em casa contra o Bradford, de divisão inferior, jogo com tendência para vários golos.",
-      "confianca": 5,
-      "hora": "20:00",
-      "id": 1,
-      "jogo": "Manchester City vs Bradford City",
-      "liga": "EFL Cup",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.23,
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "analise": "Taça de Espanha: o Barcelona é muito favorito fora contra o Zaragoza, com ataque forte e tendência para jogo com golos.",
-      "confianca": 5,
-      "hora": "20:00",
-      "id": 2,
-      "jogo": "Real Zaragoza vs Barcelona",
-      "liga": "Copa del Rey",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.16,
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "analise": "Taça de Itália: o Bolonha joga em casa contra o Palermo e o jogo tem tendência para pelo menos dois golos.",
+      "analise": "Taça da Holanda: o PSV é muito favorito em casa contra o Vitesse, jogo com tendência para vários golos (probabilidade estimada 75%).",
       "confianca": 4,
       "hora": "20:00",
-      "id": 3,
-      "jogo": "Bolonha vs US Palermo",
-      "liga": "Taça de Itália",
+      "id": 1,
+      "jogo": "PSV Eindhoven vs Vitesse",
+      "liga": "Taça KNVB",
       "mercado": "Mais/Menos golos",
-      "odd": 1.23,
+      "odd": 1.17,
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "analise": "Taça de Portugal: o Sporting joga em casa contra o Atlético CP, favorito claro com tendência para golos (probabilidade estimada 70%).",
+      "confianca": 4,
+      "hora": "20:45",
+      "id": 2,
+      "jogo": "Sporting CP vs Atlético CP",
+      "liga": "Taça de Portugal",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.28,
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "analise": "Taça da Liga inglesa: o Liverpool recebe o Bournemouth, jogo com tendência para pelo menos dois golos (probabilidade estimada 82%).",
+      "confianca": 5,
+      "hora": "20:00",
+      "id": 3,
+      "jogo": "Liverpool vs Bournemouth",
+      "liga": "EFL Cup",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.16,
       "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-15T10:20:00",
-  "data": "2026-12-15"
+  "atualizadoEm": "2026-12-16T10:06:00",
+  "data": "2026-12-16"
 }
