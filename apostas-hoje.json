@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Liga Conferência: o Monaco é muito favorito em casa contra o Lincoln Red Imps, jogo com tendência para vários golos (probabilidade estimada 78%).",
-      "confianca": 4,
-      "hora": "20:00",
+      "analise": "Probabilidade estimada 93% de pelo menos dois golos.",
+      "confianca": 5,
+      "hora": "",
       "id": 1,
-      "jogo": "AS Monaco vs Lincoln Red Imps",
-      "liga": "Liga Conferência UEFA",
+      "jogo": "Telstar vs Willem II",
+      "liga": "Eredivisie",
       "mercado": "Mais/Menos golos",
-      "odd": 1.16,
-      "tip": "Mais de 2.5 golos"
+      "odd": 1.19,
+      "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Copa del Rey: o Real Madrid visita o Real Ávila, favorito claro com tendência para golos (probabilidade estimada 75%).",
+      "analise": "Probabilidade estimada 82% de o Bayern marcar pelo menos dois golos.",
       "confianca": 4,
-      "hora": "20:00",
+      "hora": "",
       "id": 2,
-      "jogo": "Real Ávila vs Real Madrid",
-      "liga": "Copa del Rey",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.11,
-      "tip": "Mais de 2.5 golos"
+      "jogo": "Bayern München vs Werder Bremen",
+      "liga": "Bundesliga",
+      "mercado": "Total de golos da equipa da casa",
+      "odd": 1.23,
+      "tip": "Bayern marca mais de 1.5 golos"
     },
     {
-      "analise": "Taça de Portugal: o Benfica recebe o Tondela na Luz, favorito com tendência para golos (probabilidade estimada 68%).",
-      "confianca": 3,
-      "hora": "20:45",
+      "analise": "Probabilidade estimada 90% de pelo menos dois golos.",
+      "confianca": 5,
+      "hora": "",
       "id": 3,
-      "jogo": "Benfica vs Tondela",
-      "liga": "Taça de Portugal",
+      "jogo": "Lecce vs Inter",
+      "liga": "Serie A",
       "mercado": "Mais/Menos golos",
-      "odd": 1.32,
-      "tip": "Mais de 2.5 golos"
+      "odd": 1.12,
+      "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-17T10:06:00",
-  "data": "2026-12-17"
+  "atualizadoEm": "2026-12-18T10:05:00",
+  "data": "2026-12-18"
 }

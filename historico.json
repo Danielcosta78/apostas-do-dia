@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-17",
+      "jogo": "AS Monaco vs Lincoln Red Imps",
+      "liga": "Liga Conferência UEFA",
+      "odd": 1.16,
+      "placar": "6-0",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-17",
+      "jogo": "Real Ávila vs Real Madrid",
+      "liga": "Copa del Rey",
+      "odd": 1.11,
+      "placar": "1-3",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-17",
+      "jogo": "Benfica vs Tondela",
+      "liga": "Taça de Portugal",
+      "odd": 1.32,
+      "placar": "3-1",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
       "data": "2026-12-16",
       "jogo": "PSV Eindhoven vs Vitesse",
       "liga": "Taça KNVB",
