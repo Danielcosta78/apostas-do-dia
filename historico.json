@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-18",
+      "jogo": "Telstar vs Willem II",
+      "liga": "Eredivisie",
+      "odd": 1.19,
+      "placar": "2-0",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-18",
+      "jogo": "Lecce vs Inter",
+      "liga": "Serie A",
+      "odd": 1.12,
+      "placar": "1-5",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-18",
+      "jogo": "Bayern München vs Werder Bremen",
+      "liga": "Bundesliga",
+      "odd": 1.23,
+      "placar": "2-0",
+      "resultado": "acerto",
+      "tip": "Bayern marca mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-17",
       "jogo": "AS Monaco vs Lincoln Red Imps",
       "liga": "Liga Conferência UEFA",

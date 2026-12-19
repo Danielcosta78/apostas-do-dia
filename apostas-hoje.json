@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada 93% de pelo menos dois golos.",
-      "confianca": 5,
-      "hora": "",
-      "id": 1,
-      "jogo": "Telstar vs Willem II",
-      "liga": "Eredivisie",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.19,
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "analise": "Probabilidade estimada 82% de o Bayern marcar pelo menos dois golos.",
+      "analise": "Probabilidade estimada 80% de pelo menos três golos.",
       "confianca": 4,
-      "hora": "",
-      "id": 2,
-      "jogo": "Bayern München vs Werder Bremen",
+      "hora": "14:30",
+      "id": 1,
+      "jogo": "Bayer Leverkusen vs Eintracht Frankfurt",
       "liga": "Bundesliga",
-      "mercado": "Total de golos da equipa da casa",
-      "odd": 1.23,
-      "tip": "Bayern marca mais de 1.5 golos"
+      "mercado": "Mais/Menos golos",
+      "odd": 1.2,
+      "tip": "Mais de 2.5 golos"
     },
     {
-      "analise": "Probabilidade estimada 90% de pelo menos dois golos.",
+      "analise": "Probabilidade estimada 86% de pelo menos dois golos.",
       "confianca": 5,
-      "hora": "",
-      "id": 3,
-      "jogo": "Lecce vs Inter",
+      "hora": "17:00",
+      "id": 2,
+      "jogo": "AC Milan vs Como 1907",
       "liga": "Serie A",
       "mercado": "Mais/Menos golos",
-      "odd": 1.12,
+      "odd": 1.22,
       "tip": "Mais de 1.5 golos"
+    },
+    {
+      "analise": "Probabilidade estimada 92% de pelo menos três golos.",
+      "confianca": 5,
+      "hora": "20:00",
+      "id": 3,
+      "jogo": "FC Barcelona vs Real Sociedad",
+      "liga": "La Liga",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.16,
+      "tip": "Mais de 2.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-18T10:05:00",
-  "data": "2026-12-18"
+  "atualizadoEm": "2026-12-19T09:55:00",
+  "data": "2026-12-19"
 }
