@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-20",
+      "jogo": "Go Ahead Eagles vs Ajax",
+      "liga": "Eredivisie",
+      "odd": 1.09,
+      "placar": "0-0",
+      "resultado": "falhou",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-20",
+      "jogo": "SC Freiburg vs VfB Stuttgart",
+      "liga": "Bundesliga",
+      "odd": 1.17,
+      "placar": "2-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-20",
+      "jogo": "Brighton vs Ipswich Town",
+      "liga": "Premier League",
+      "odd": 1.35,
+      "placar": "4-0",
+      "resultado": "acerto",
+      "tip": "Brighton marca mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-19",
       "jogo": "FC Barcelona vs Real Sociedad",
       "liga": "La Liga",
