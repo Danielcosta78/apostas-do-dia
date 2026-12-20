@@ -222,10 +222,11 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
  #kpis .kpi .num{font-size:20px}
  #kpis .kpi span{font-size:11px;line-height:1.2;display:block}
 }
-.calcrow{flex-wrap:nowrap;gap:8px}
-.calcrow .btn{flex:1 1 0;min-width:0;padding:10px 6px;gap:6px;white-space:nowrap}
-.calcrow .btn .ic{width:16px;height:16px;flex:none}
-@media(max-width:359px){.calcrow .btn{font-size:12px;padding:10px 4px;gap:4px}}
+.calcrow{flex-wrap:nowrap;gap:6px}
+.calcrow .btn{flex:1 1 0;min-width:0;padding:10px 4px;gap:4px;white-space:nowrap;font-size:12px;overflow:hidden}
+.calcrow .btn:nth-child(2){flex-grow:1.5}
+.calcrow .btn .ic{width:14px;height:14px;flex:none}
+@media(max-width:340px){.calcrow .btn{font-size:11px}.calcrow .btn .ic{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
