@@ -164,11 +164,12 @@ input:focus,select:focus{outline:3px solid color-mix(in srgb,var(--blue2) 40%,tr
 .pill.void{background:var(--bg);color:var(--mut)}
 .pos{color:var(--okt)!important}.neg{color:var(--kot)!important}
 .empty{padding:26px;text-align:center;color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:16px}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:10px}
-summary{font:700 16px var(--fh);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:6px}
+summary{font:700 14px/1.3 var(--fh);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:24px}
+summary .ic{flex:none;width:18px;height:18px}
 summary::-webkit-details-marker{display:none}
 summary .ic{transition:transform .2s}details[open] summary .ic{transform:rotate(45deg)}
-details p{margin-top:10px;color:var(--mut);font-size:15px}
+details p{margin-top:6px;color:var(--mut);font-size:13px;line-height:1.4}
 .meter{height:10px;border-radius:99px;background:var(--bg);overflow:hidden;margin-top:6px}.meter i{display:block;height:100%;background:var(--mint)}.meter i.hot{background:var(--coral)}
 footer{padding:26px 0 8px;color:var(--mut);font-size:13px;text-align:center}
 /* toast + dialog */
@@ -183,7 +184,7 @@ footer{padding:26px 0 8px;color:var(--mut);font-size:13px;text-align:center}
  #toast.on{transform:translateY(0)}
  #toast button{padding:12px 18px;font-size:15px;border-radius:12px;min-height:44px}
 }
-dialog{border:0;border-radius:24px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.55);max-height:90vh;overflow:auto}
+dialog{margin:auto;border:0;border-radius:24px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.55);max-height:90vh;overflow:auto}
 dialog::backdrop{background:rgba(10,12,40,.62)}
 .dlg{padding:22px}.dlg h2{font-size:22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
 .dlg hr{border:0;border-top:1px solid var(--line);margin:16px 0}
@@ -202,6 +203,8 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
  .hstats span{font-size:11px;line-height:1.2;display:block}
  .sec-h{margin-top:18px}
 }
+footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
+#faqDlg .dlg{padding:18px}#faqDlg .dlg h2{font-size:18px;margin-bottom:12px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -212,6 +215,7 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 0c0 1.7-2.5 2-2.5 3.5M12 17v.01"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></symbol>
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
@@ -258,12 +262,6 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
  <div class="slip"><div class="picks" id="picks"></div><div class="combo" id="combo"></div></div>
  <div class="btn-row" id="todayActs"></div>
  <p class="upd" id="upd"></p>
- <div class="sec-h"><h2>Perguntas frequentes</h2></div>
- <details><summary>As apostas garantem lucro?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Não. Nenhuma aposta é garantida. As análises são opiniões baseadas em dados e qualquer aposta pode falhar.</p></details>
- <details><summary>Quando são atualizadas?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Todos os dias. A hora da última atualização aparece por baixo das apostas. Toca em atualizar no topo para ir buscar os dados mais recentes.</p></details>
- <details><summary>O que significa a confiança?<svg class="ic"><use href="#i-plus"/></svg></summary><p>É uma nota de 1 a 5 estrelas que mostra o quanto acreditamos na aposta, com base na análise do jogo.</p></details>
- <details><summary>As falhas aparecem no histórico?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Sim. Cada aposta fica marcada como acerto ou falhou e as estatísticas usam todas.</p></details>
- <details><summary>Que valor devo apostar?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Apenas um valor que possas perder sem afetar as tuas contas. Define um limite diário nas definições e respeita-o.</p></details>
  <div class="warn"><svg class="ic"><use href="#i-warn"/></svg><p><strong>Jogo responsável.</strong> As apostas envolvem risco e não garantem ganhos. Destina-se apenas a maiores de 18 anos. Se sentires que o jogo é um problema, procura ajuda profissional.</p></div>
 </section>
 
@@ -359,9 +357,18 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 </section>
 </main>
 
-<footer><div class="wrap">© <span id="yr"></span> Tips do Dia · v<span id="ver"></span><br>Conteúdo informativo. Não é aconselhamento financeiro.</div></footer>
+<footer><div class="wrap"><button class="btn line sm" data-act="faq"><svg class="ic"><use href="#i-help"/></svg>Perguntas frequentes</button><br><span class="fcopy">© <span id="yr"></span> Tips do Dia · v<span id="ver"></span><br>Conteúdo informativo. Não é aconselhamento financeiro.</span></div></footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="faqDlg" aria-labelledby="faqT"><div class="dlg">
+ <h2 id="faqT">Perguntas frequentes <button class="ibtn" data-act="faq-close" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></h2>
+ <details><summary>As apostas garantem lucro?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Não. Nenhuma aposta é garantida. As análises são opiniões baseadas em dados e qualquer aposta pode falhar.</p></details>
+ <details><summary>Quando são atualizadas?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Todos os dias. A hora da última atualização aparece por baixo das apostas. Toca em atualizar no topo para ir buscar os dados mais recentes.</p></details>
+ <details><summary>O que significa a confiança?<svg class="ic"><use href="#i-plus"/></svg></summary><p>É uma nota de 1 a 5 estrelas que mostra o quanto acreditamos na aposta, com base na análise do jogo.</p></details>
+ <details><summary>As falhas aparecem no histórico?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Sim. Cada aposta fica marcada como acerto ou falhou e as estatísticas usam todas.</p></details>
+ <details><summary>Que valor devo apostar?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Apenas um valor que possas perder sem afetar as tuas contas. Define um limite diário nas definições e respeita-o.</p></details>
+</div></dialog>
 
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dlg">
  <h2 id="dlgT">Definições <button class="ibtn" data-act="close" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></h2>
@@ -695,7 +702,7 @@ const ACT={
  'bet-del':el=>{if(confirm('Apagar esta aposta do registo?')){S.bets=S.bets.filter(x=>x.id!==el.dataset.id);persist();renderBank()}},
  'reset-bank':()=>{if(confirm('Apagar TODO o registo da banca? Não podes desfazer.')){S.bets=[];persist();renderBank();toast('Registo apagado')}},
  'ios-dismiss':()=>{S.hideIos=true;persist();$('#iosHint').hidden=true},
- 'settings':openSettings,'close':()=>$('#dlg').close(),'export':exportData,'import':()=>$('#fileImp').click(),
+ 'settings':openSettings,'close':()=>$('#dlg').close(),'faq':()=>{const d=$('#faqDlg');d.querySelectorAll('details').forEach(x=>x.open=false);if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','')},'faq-close':()=>$('#faqDlg').close(),'export':exportData,'import':()=>$('#fileImp').click(),
  'install':doInstall,'check-update':checkUpdate,'refresh':()=>loadAll(true),'share':share
 };
 document.addEventListener('click',e=>{
@@ -723,6 +730,7 @@ on('#dTheme','change',e=>{S.theme=e.target.value;persist();applyTheme()});
 on('#fileImp','change',e=>{const f=e.target.files[0];e.target.value='';if(f)importData(f)});
 on('#bForm','submit',e=>{e.preventDefault();if(addBet({desc:$('#bDesc').value.trim()||'Aposta',stake:$('#bStake').value,odd:$('#bOdd').value,date:$('#bDate').value})){$('#bDesc').value='';$('#bOdd').value='';toast('Aposta registada')}});
 on('#dlg','click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+on('#faqDlg','click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
 const net=()=>{$('#offline').hidden=navigator.onLine};
 addEventListener('online',()=>{net();loadAll()});addEventListener('offline',net);
 /* ícone para iOS (Safari não aceita SVG): desenhado em canvas */
