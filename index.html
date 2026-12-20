@@ -328,7 +328,7 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
   <h3>Simulador de lucro</h3><p class="sub" style="margin-bottom:12px">E se tivesses seguido todas as apostas do histórico?</p>
   <div class="seg" id="simMode" role="group" aria-label="Modo"><button data-set="sim.mode" data-v="fixa">Stake fixa</button><button data-set="sim.mode" data-v="composta">Juros compostos</button></div>
   <div class="row3">
-   <div class="field" id="simStakeF"><label for="simStake">Stake por aposta</label><input id="simStake" inputmode="decimal"></div>
+   <div class="field" id="simStakeF"><label for="simStake" id="simStakeL">Stake por aposta</label><input id="simStake" inputmode="decimal"></div>
    <div class="field" id="simBankF" hidden><label for="simBank">Banca inicial</label><input id="simBank" inputmode="decimal"></div>
    <div class="field" id="simPctF" hidden><label for="simPct">% da banca por aposta</label><input id="simPct" inputmode="decimal"></div>
   </div>
@@ -384,6 +384,7 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
   <div class="field"><label for="dLimit">Limite diário (0 = sem)</label><input id="dLimit" inputmode="decimal"></div>
   <div class="field"><label for="dBank">Banca inicial</label><input id="dBank" inputmode="decimal"></div>
  </div>
+ <div class="field"><label for="dMode">Tipo de aposta</label><select id="dMode"><option value="multi">Múltipla (as do dia juntas)</option><option value="single">Individual (cada uma separada)</option></select></div>
  <div class="field"><label for="dTheme">Tema</label><select id="dTheme"><option value="auto">Automático</option><option value="light">Claro</option><option value="dark">Escuro</option></select></div>
  <hr>
  <div class="btn-row">
@@ -408,7 +409,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const LS='tdd:v1';
-const DEF={stake:10,currency:'€',limit:0,bank0:100,theme:'auto',hideIos:false,bets:[],
+const DEF={stake:10,currency:'€',limit:0,bank0:100,theme:'auto',betMode:'multi',hideIos:false,bets:[],
  sim:{mode:'fixa',bank:100,pct:5},
  calc:{tab:'ganhos',mode:'multi',stake:'10',want:'50',lines:[],seeded:false,ev:{odd:'2.00',p:'55',bank:'100',frac:'0.25'}},
  hist:{res:'todos',liga:'todas',per:'tudo'}};
@@ -416,6 +417,7 @@ function loadState(){
  let s={};try{s=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch{}
  const c=s.calc||{};
  const o={...DEF,...s,sim:{...DEF.sim,...(s.sim||{})},calc:{...DEF.calc,...c,ev:{...DEF.calc.ev,...(c.ev||{})}},hist:{...DEF.hist,...(s.hist||{})}};
+ if(o.betMode!=='single')o.betMode='multi';
  if(!Array.isArray(o.bets))o.bets=[];if(!Array.isArray(o.calc.lines))o.calc.lines=[];
  return o;
 }
@@ -437,6 +439,19 @@ const fmtLong=iso=>{const t=dObj(iso).toLocaleDateString('pt-PT',{weekday:'long'
 const daysAgo=iso=>Math.round((dObj(todayISO())-dObj(iso))/864e5);
 const NW=['Zero','Uma','Duas','Três','Quatro','Cinco','Seis','Sete','Oito','Nove','Dez'];
 const settled=x=>x.resultado==='acerto'||x.resultado==='falhou';
+/* Modo de aposta: 'multi' = as apostas do dia formam uma múltipla (se uma falha, o dia falha); 'single' = cada aposta é individual */
+const MULTI=()=>S.betMode!=='single';
+const isVoid=x=>/anul|void|reemb/i.test(String(x.resultado||''));
+const comboOf=g=>{const legs=g.filter(x=>!isVoid(x)),o=legs.reduce((a,x)=>a*(Number(x.odd)||1),1);
+ const res=legs.some(x=>x.resultado==='falhou')?'falhou':(legs.length&&legs.every(x=>x.resultado==='acerto')?'acerto':'pendente');
+ return {res,odd:o}};
+const byDay=list=>{const m=new Map();for(const x of list){if(!m.has(x.data))m.set(x.data,[]);m.get(x.data).push(x)}return m};
+/* unidades de aposta fechadas, por ordem cronológica: dias (múltipla) ou apostas individuais */
+function betUnits(asc){
+ if(!MULTI())return asc.filter(settled);
+ const out=[];for(const [d,g] of byDay(asc)){const c=comboOf(g);if(c.res!=='pendente')out.push({data:d,resultado:c.res,odd:c.odd,legs:g})}
+ return out;
+}
 const tipo=t=>/\bmarca\b/i.test(t)?'Equipa marca':/menos de/i.test(t)?'Menos de golos':/mais de/i.test(t)?'Mais de golos':'Outros';
 const errBox=f=>`<div class="empty">Não foi possível carregar <strong>${esc(f)}</strong>. Verifica a ligação e toca em atualizar.</div>`;
 /* "Equipa A vs Equipa B": em mobile a 2.ª equipa vai para a linha de baixo */
@@ -485,23 +500,23 @@ const ACC=['var(--blue2)','var(--coral)','var(--mint)'];
 function renderToday(){
  const a=picks();
  if(ERR.today&&!TODAY){$('#hero').innerHTML='';$('#picks').innerHTML=errBox('apostas-hoje.json');$('#combo').hidden=true;$('#todayActs').innerHTML='';$('#upd').textContent='';return}
- const sc=HIST.filter(settled),w=sc.filter(x=>x.resultado==='acerto').length,rate=sc.length?Math.round(w/sc.length*100):0;
+ const sc=betUnits(HIST_ASC).reverse(),w=sc.filter(x=>x.resultado==='acerto').length,rate=sc.length?Math.round(w/sc.length*100):0;
  let streak=0;for(const x of sc){if(x.resultado==='acerto')streak++;else break}
- const comb=a.reduce((x,p)=>x*Number(p.odd),1),st=S.stake;
+ const comb=a.reduce((x,p)=>x*Number(p.odd),1),st=S.stake,multi=MULTI();
  $('#hero').innerHTML=`<span class="tag">${ic('bolt')}${esc(TODAY&&TODAY.data?fmtLong(TODAY.data):'Hoje')}</span>
   <h1>${esc(NW[a.length]||a.length)} ${a.length===1?'aposta':'apostas'} para hoje</h1>
   <p>Cada escolha vem com análise, odd e nível de confiança. Aposta apenas o que podes perder.</p>
-  <div class="hstats"><div><b>${a.length?odd(comb):'–'}</b><span>Odd combinada</span></div><div><b>${rate}%</b><span>Taxa de acerto</span></div><div><b>${streak}</b><span>Acertos seguidos</span></div></div>`;
+  <div class="hstats"><div><b>${a.length?odd(multi?comb:a.reduce((x,p)=>x+Number(p.odd),0)/a.length):'–'}</b><span>${multi?'Odd combinada':'Odd média'}</span></div><div><b>${rate}%</b><span>Taxa de acerto</span></div><div><b>${streak}</b><span>Acertos seguidos</span></div></div>`;
  $('#picks').innerHTML=a.length?`<div class="shead" aria-hidden="true"><span></span><span>Jogo e aposta</span><span>Análise</span><span>Odd</span></div>`+a.map((p,i)=>{const o=Number(p.odd),c=Math.max(0,Math.min(5,Number(p.confianca)||0));return `<article class="srow" style="--ac:${ACC[i%3]}">
   <span class="sn">${i+1}</span>
   <div class="smain"><div class="smeta"><span>${ic('ball')} ${esc(p.liga)}</span><span>${ic('clock')} ${esc(p.hora)}</span></div>
    <h3>${vsHtml(p.jogo)}</h3>
    <div class="stip"><span>${esc(p.mercado)}:</span><strong>${esc(p.tip)}</strong><span class="stars" role="img" aria-label="Confiança ${c} de 5">${[1,2,3,4,5].map(n=>ic('star','fill '+(n>c?'off':''))).join('')}</span></div></div>
   <p class="sana">${esc(p.analise)}</p>
-  <div class="sodd"><div class="orow"><span class="odd">${odd(o)}</span><button class="sadd" data-act="add-pick" data-i="${i}" aria-label="Registar na banca" title="Registar na banca">${ic('wallet')}</button></div><span class="sgain">${money(st)} → <b>${signed(st*(o-1))}</b></span></div></article>`}).join(''):'<div class="empty">Ainda não há apostas publicadas para hoje.</div>';
+  <div class="sodd"><div class="orow"><span class="odd">${odd(o)}</span>${multi?'':`<button class="sadd" data-act="add-pick" data-i="${i}" aria-label="Registar na banca" title="Registar na banca">${ic('wallet')}</button>`}</div>${multi?'':`<span class="sgain">${money(st)} → <b>${signed(st*(o-1))}</b></span>`}</div></article>`}).join(''):'<div class="empty">Ainda não há apostas publicadas para hoje.</div>';
  const cb=$('#combo');cb.hidden=!a.length;
- cb.innerHTML=`<div><strong>Odd combinada das ${a.length} apostas</strong><span>Só ganha se todas acertarem · com ${money(st)}: ${signed(st*(comb-1))}</span></div><div class="num">${odd(comb)}</div>`;
- $('#todayActs').innerHTML=a.length?`<button class="btn blue" data-act="calc-today">${ic('calc')} Calcular ganhos</button><button class="btn line" data-act="add-combo">${ic('wallet')} Registar múltipla</button>`:'';
+ cb.innerHTML=multi?`<div><strong>Múltipla das ${a.length} apostas</strong><span>Se uma falhar, a múltipla perde · com ${money(st)}: ${signed(st*(comb-1))}</span></div><div class="num">${odd(comb)}</div>`:`<div><strong>${a.length} ${a.length===1?'aposta individual':'apostas individuais'}</strong><span>${money(st)} em cada · se todas acertarem: ${signed(st*a.reduce((x,p)=>x+Number(p.odd)-1,0))}</span></div><div class="num">${a.length}×</div>`;
+ $('#todayActs').innerHTML=a.length?`<button class="btn blue" data-act="calc-today">${ic('calc')} Calcular ganhos</button><button class="btn line" data-act="add-combo">${ic('wallet')} ${multi?'Registar múltipla':'Registar todas'}</button>`:'';
  if(TODAY){const d=new Date(TODAY.atualizadoEm||TODAY.data);$('#upd').innerHTML=isNaN(d)?'':`${ic('bell')} Atualizado a ${d.toLocaleDateString('pt-PT',{day:'2-digit',month:'long',year:'numeric'})} às ${d.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'})}`}
 }
 async function share(){
@@ -520,11 +535,24 @@ function renderHist(){
  $('#fLiga').innerHTML='<option value="todas">Todas as ligas</option>'+ligas.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('');
  $('#fLiga').value=S.hist.liga;
  $$('#fRes button,#fPer button').forEach(b=>{const [g,k]=b.dataset.set.split('.');b.setAttribute('aria-pressed',S[g][k]===b.dataset.v)});
- const l=HIST.filter(x=>(S.hist.res==='todos'||x.resultado===S.hist.res)&&(S.hist.liga==='todas'||x.liga===S.hist.liga)&&(S.hist.per==='tudo'||daysAgo(x.data)<Number(S.hist.per)));
+ const per=x=>S.hist.per==='tudo'||daysAgo(x)<Number(S.hist.per);
+ if(MULTI()){
+  const days=[...byDay(HIST)].map(([d,g])=>({d,g,c:comboOf(g)})).filter(x=>(S.hist.res==='todos'||x.c.res===S.hist.res)&&(S.hist.liga==='todas'||x.g.some(y=>y.liga===S.hist.liga))&&per(x.d));
+  if(!days.length){root.innerHTML='<div class="empty" style="margin-top:16px">Sem apostas neste filtro.</div>';return}
+  const sd=days.filter(x=>x.c.res!=='pendente'),w=sd.filter(x=>x.c.res==='acerto').length;
+  let h=`<p class="sub" style="margin-top:14px">${days.length} ${days.length===1?'múltipla':'múltiplas'} · ${sd.length?pct(w/sd.length*100,0):'–'} de acerto · lucro simulado com stake de ${money(S.stake)} por múltipla</p>`;
+  for(const {d,g,c} of days){
+   const pr=c.res==='acerto'?S.stake*(c.odd-1):c.res==='falhou'?-S.stake:0;
+   const pill=c.res==='acerto'?'<span class="pill ok">'+ic('check')+' Múltipla ganhou</span>':c.res==='falhou'?'<span class="pill no">'+ic('x')+' Múltipla perdeu</span>':'<span class="pill pend">Pendente</span>';
+   h+=`<div class="day"><div class="dayh">${esc(fmtLong(d))}<span>odd ${odd(c.odd)} · ${c.res==='pendente'?'–':`<b class="${pr>=0?'pos':'neg'}">${signed(pr)}</b>`}</span></div>`+g.map(x=>{const ok=x.resultado==='acerto',nd=!settled(x);return `<div class="item"><div><div class="j">${esc(x.jogo)}</div><small>${esc(x.liga)}</small><small>${esc(x.tip)} · odd ${odd(x.odd)}${x.placar?' · '+esc(x.placar):''}</small></div><div class="r"><span class="pill ${nd?'pend':ok?'ok':'no'}">${nd?'Pendente':ic(ok?'check':'x')+' '+(ok?'Acerto':'Falhou')}</span></div></div>`}).join('')+`<div class="item"><div><div class="j">Resultado da múltipla</div></div><div class="r">${pill}</div></div></div>`;
+  }
+  root.innerHTML=h;return;
+ }
+ const l=HIST.filter(x=>(S.hist.res==='todos'||x.resultado===S.hist.res)&&(S.hist.liga==='todas'||x.liga===S.hist.liga)&&per(x.data));
  if(!l.length){root.innerHTML='<div class="empty" style="margin-top:16px">Sem apostas neste filtro.</div>';return}
  const sc=l.filter(settled),w=sc.filter(x=>x.resultado==='acerto').length;
  const groups=new Map();for(const x of l){if(!groups.has(x.data))groups.set(x.data,[]);groups.get(x.data).push(x)}
- let h=`<p class="sub" style="margin-top:14px">${l.length} apostas · ${sc.length?pct(w/sc.length*100,0):'–'} de acerto · lucro simulado com stake de ${money(S.stake)} no fim de cada dia</p>`;
+ let h=`<p class="sub" style="margin-top:14px">${l.length} apostas · ${sc.length?pct(w/sc.length*100,0):'–'} de acerto · lucro simulado com stake de ${money(S.stake)} em cada aposta</p>`;
  for(const [d,g] of groups){
   const gs=g.filter(settled),gw=gs.filter(x=>x.resultado==='acerto').length;
   const pr=gs.reduce((s,x)=>s+(x.resultado==='acerto'?S.stake*(Number(x.odd)-1):-S.stake),0);
@@ -548,16 +576,17 @@ function groupRows(list,key){
  return [...m].sort((a,b)=>b[1].n-a[1].n);
 }
 function rowsHtml(rows){
- return rows.length?rows.map(([k,r])=>{const t=r.w/r.n*100;return `<div class="lg"><div class="lgh"><b>${esc(k)}</b><span>${r.w}/${r.n} · ${pct(t,0)} · <b class="${r.p>=0?'pos':'neg'}">${signed(r.p)}</b></span></div><div class="bar"><i style="width:${t.toFixed(0)}%"></i></div></div>`}).join(''):'<div class="empty">Sem dados.</div>';
+ const multi=MULTI();
+ return rows.length?rows.map(([k,r])=>{const t=r.w/r.n*100;return `<div class="lg"><div class="lgh"><b>${esc(k)}</b><span>${r.w}/${r.n} · ${pct(t,0)}${multi?'':` · <b class="${r.p>=0?'pos':'neg'}">${signed(r.p)}</b>`}</span></div><div class="bar"><i style="width:${t.toFixed(0)}%"></i></div></div>`}).join(''):'<div class="empty">Sem dados.</div>';
 }
 function renderStats(){
  if(ERR.hist&&!HIST.length){$('#kpis').innerHTML=errBox('historico.json');$('#simChart').innerHTML='';$('#simChips').innerHTML='';$('#byLiga').innerHTML='';$('#byTipo').innerHTML='';return}
- const sc=HIST_ASC.filter(settled),ok=sc.filter(x=>x.resultado==='acerto'),no=sc.length-ok.length;
+ const multi=MULTI(),sc=betUnits(HIST_ASC),ok=sc.filter(x=>x.resultado==='acerto'),no=sc.length-ok.length;
  const rate=sc.length?ok.length/sc.length*100:0;
  let cur=0;for(let i=sc.length-1;i>=0&&sc[i].resultado==='acerto';i--)cur++;
  let best=0,run=0;for(const x of sc){if(x.resultado==='acerto'){run++;best=Math.max(best,run)}else run=0}
  const fx=sc.reduce((s,x)=>s+(x.resultado==='acerto'?S.stake*(Number(x.odd)-1):-S.stake),0),roi=sc.length?fx/(S.stake*sc.length)*100:0;
- $('#kpis').innerHTML=[['b','target',pct(rate,0),'Taxa de acerto'],['g','check',`${ok.length}/${sc.length}`,'Acertos / apostas'],['r','x',no,'Falhas'],['y','bolt',cur,'Acertos seguidos'],['b','star',best,'Melhor sequência'],['g','chart',(roi>=0?'+':'')+pct(roi),`ROI (stake ${money(S.stake)})`]]
+ $('#kpis').innerHTML=[['b','target',pct(rate,0),'Taxa de acerto'],['g','check',`${ok.length}/${sc.length}`,multi?'Múltiplas ganhas':'Acertos / apostas'],['r','x',no,'Falhas'],['y','bolt',cur,multi?'Dias ganhos seguidos':'Acertos seguidos'],['b','star',best,'Melhor sequência'],['g','chart',(roi>=0?'+':'')+pct(roi),`ROI (stake ${money(S.stake)}${multi?' por múltipla':''})`]]
   .map(k=>`<div class="kpi ${k[0]}">${ic(k[1])}<div class="num">${k[2]}</div><span>${k[3]}</span></div>`).join('');
  $$('#simMode button').forEach(b=>b.setAttribute('aria-pressed',S.sim.mode===b.dataset.v));
  const comp=S.sim.mode==='composta';
@@ -566,8 +595,10 @@ function renderStats(){
  const sim=simulate(sc),sroi=sim.staked?sim.profit/sim.staked*100:0;
  $('#simChart').innerHTML=lineChart(sim.series,'Lucro acumulado simulado');
  $('#simChips').innerHTML=`<div class="chip"><b class="${sim.profit>=0?'pos':'neg'}">${signed(sim.profit)}</b>Lucro</div><div class="chip"><b class="${sroi>=0?'pos':'neg'}">${(sroi>=0?'+':'')+pct(sroi)}</b>ROI</div>`+(comp?`<div class="chip"><b>${money(sim.final)}</b>Banca final</div>`:'')+`<div class="chip"><b>${money(-sim.dd)}</b>Maior quebra</div><div class="chip"><b>${money(sim.staked)}</b>Total apostado</div>`;
- $('#byLiga').innerHTML=rowsHtml(groupRows(sc,x=>x.liga));
- $('#byTipo').innerHTML=rowsHtml(groupRows(sc,x=>tipo(x.tip||'')));
+ const sp=HIST_ASC.filter(settled);
+ $('#byLiga').innerHTML=rowsHtml(groupRows(sp,x=>x.liga));
+ $('#byTipo').innerHTML=rowsHtml(groupRows(sp,x=>tipo(x.tip||'')));
+ $('#simStakeL').textContent=multi?'Stake por múltipla':'Stake por aposta';
 }
 /* CALCULADORA */
 function renderLines(){
@@ -642,7 +673,7 @@ function applyTheme(){
  $$('meta[name=theme-color]').forEach(m=>{m.content=S.theme==='dark'?'#0E1030':S.theme==='light'?'#F3F6FF':(m.media.includes('dark')?'#0E1030':'#F3F6FF')});
 }
 function openSettings(){
- $('#dStake').value=S.stake;$('#dCur').value=cleanCur(S.currency);$('#dLimit').value=S.limit;$('#dBank').value=S.bank0;$('#dTheme').value=S.theme;
+ $('#dStake').value=S.stake;$('#dCur').value=cleanCur(S.currency);$('#dLimit').value=S.limit;$('#dBank').value=S.bank0;$('#dTheme').value=S.theme;$('#dMode').value=S.betMode;
  const d=$('#dlg');if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
 }
 function exportData(){
@@ -696,8 +727,8 @@ function renderAll(){renderToday();renderHist();renderStats();renderCalc();rende
 const RENDER={hist:renderHist,calc:renderCalc,sim:renderStats};
 const ACT={
  'add-pick':el=>{const p=picks()[+el.dataset.i];if(p&&addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))toast('Registada na tua banca',{label:'Ver',fn:()=>show('banca')})},
- 'add-combo':()=>{const a=picks();if(!a.length)return;if(addBet({desc:'Múltipla: '+a.map(p=>p.jogo).join(' + '),stake:S.stake,odd:a.reduce((x,p)=>x*Number(p.odd),1)}))toast('Múltipla registada',{label:'Ver',fn:()=>show('banca')})},
- 'calc-today':()=>{useToday();S.calc.tab='ganhos';S.calc.mode='multi';S.calc.stake=String(S.stake);persist();renderCalc();show('calc')},
+ 'add-combo':()=>{const a=picks();if(!a.length)return;if(!MULTI()){let n=0;for(const p of a){if(addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))n++;else break}if(n)toast(n===1?'Registada na tua banca':`${n} apostas registadas`,{label:'Ver',fn:()=>show('banca')});return}if(addBet({desc:'Múltipla: '+a.map(p=>p.jogo).join(' + '),stake:S.stake,odd:a.reduce((x,p)=>x*Number(p.odd),1)}))toast('Múltipla registada',{label:'Ver',fn:()=>show('banca')})},
+ 'calc-today':()=>{useToday();S.calc.tab='ganhos';S.calc.mode=MULTI()?'multi':'simples';S.calc.stake=String(S.stake);persist();renderCalc();show('calc')},
  'calc-use-today':()=>{useToday();persist();renderLines();calcOut()},
  'calc-add':()=>{S.calc.lines.push({odd:'',label:''});persist();renderLines();calcOut();const i=$$('#cLines input[data-k=odd]');if(i.length)i[i.length-1].focus()},
  'calc-del':el=>{S.calc.lines.splice(+el.dataset.i,1);persist();renderLines();calcOut()},
@@ -730,6 +761,7 @@ on('#dStake','change',e=>{S.stake=Math.max(.01,num(e.target.value,10));S.calc.st
 on('#dCur','change',e=>{S.currency=cleanCur(e.target.value);e.target.value=S.currency;persist();renderAll()});
 on('#dLimit','change',e=>{S.limit=Math.max(0,num(e.target.value));persist();renderBank()});
 on('#dBank','change',e=>{S.bank0=Math.max(0,num(e.target.value,100));persist();renderBank()});
+on('#dMode','change',e=>{S.betMode=e.target.value==='single'?'single':'multi';S.calc.mode=S.betMode==='single'?'simples':'multi';persist();renderAll()});
 on('#dTheme','change',e=>{S.theme=e.target.value;persist();applyTheme()});
 on('#fileImp','change',e=>{const f=e.target.files[0];e.target.value='';if(f)importData(f)});
 on('#bForm','submit',e=>{e.preventDefault();if(addBet({desc:$('#bDesc').value.trim()||'Aposta',stake:$('#bStake').value,odd:$('#bOdd').value,date:$('#bDate').value})){$('#bDesc').value='';$('#bOdd').value='';toast('Aposta registada')}});
