@@ -222,6 +222,10 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
  #kpis .kpi .num{font-size:20px}
  #kpis .kpi span{font-size:11px;line-height:1.2;display:block}
 }
+.calcrow{flex-wrap:nowrap;gap:8px}
+.calcrow .btn{flex:1 1 0;min-width:0;padding:10px 6px;gap:6px;white-space:nowrap}
+.calcrow .btn .ic{width:16px;height:16px;flex:none}
+@media(max-width:359px){.calcrow .btn{font-size:12px;padding:10px 4px;gap:4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -303,7 +307,7 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
    <div class="seg" id="calcMode" role="group" aria-label="Tipo de aposta"><button data-set="calc.mode" data-v="multi">Múltipla</button><button data-set="calc.mode" data-v="simples">Simples (uma a uma)</button></div>
    <div class="field"><label for="cStake" id="cStakeLbl">Stake</label><input id="cStake" inputmode="decimal" placeholder="10"></div>
    <div id="cLines"></div>
-   <div class="btn-row" style="margin-top:6px">
+   <div class="btn-row calcrow" style="margin-top:6px">
     <button class="btn line sm" data-act="calc-add"><svg class="ic"><use href="#i-plus"/></svg>Adicionar</button>
     <button class="btn line sm" data-act="calc-use-today"><svg class="ic"><use href="#i-target"/></svg>Usar as de hoje</button>
     <button class="btn line sm" data-act="calc-clear"><svg class="ic"><use href="#i-trash"/></svg>Limpar</button>
