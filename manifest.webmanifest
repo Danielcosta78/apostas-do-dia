@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Tips do Dia – 3 apostas desportivas por dia",
+  "short_name": "Tips do Dia",
+  "description": "Três apostas desportivas por dia com análise, histórico público, estatísticas, calculadora de ganhos e registo da tua banca.",
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E1030",
+  "theme_color": "#2B2FD9",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" },
+    { "src": "icons/monochrome.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "monochrome" }
+  ],
+  "shortcuts": [
+    { "name": "Apostas de hoje", "short_name": "Hoje", "url": "./?tab=hoje", "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Calculadora de ganhos", "short_name": "Calculadora", "url": "./?tab=calc", "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Histórico", "short_name": "Histórico", "url": "./?tab=hist", "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "A minha banca", "short_name": "Banca", "url": "./?tab=banca", "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
+  ]
+}
