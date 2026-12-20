@@ -1,6 +1,6 @@
 /* Tips do Dia – service worker
    Muda VERSION sempre que alterares ficheiros da app para forçar atualização. */
-const VERSION = 'v1.1.0';
+const VERSION = 'v1.1.1';
 const SHELL = 'tdd-shell-' + VERSION;
 const DATA = 'tdd-data-v1';
 const FONTS = 'tdd-fonts-v1';

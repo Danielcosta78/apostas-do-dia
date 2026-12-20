@@ -88,6 +88,8 @@ button{font:inherit;color:inherit}
 .smeta{display:flex;gap:4px 12px;flex-wrap:wrap;color:var(--mut);font-size:12.5px;font-weight:600}
 .smeta .ic{width:1em;height:1em;vertical-align:-.15em}
 .smain h3{font-size:16px;line-height:1.25;margin:2px 0 5px}
+.vs .t1,.vs .t2{display:inline}
+.vs i{font-style:normal;color:var(--mut);font-weight:600;font-size:.85em}
 .stip{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;font-size:13.5px;color:var(--mut)}
 .stip strong{color:var(--ink);font:700 14px var(--fh)}
 .stars{display:inline-flex;gap:2px;color:var(--sun)}.stars .ic{width:13px;height:13px;vertical-align:0}.stars .off{color:var(--line)}
@@ -179,7 +181,20 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 .dlg{padding:22px}.dlg h2{font-size:22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
 .dlg hr{border:0;border-top:1px solid var(--line);margin:16px 0}
 .dlg .btn-row{margin-top:8px}
-@media(max-width:820px){.hero{padding:20px;border-radius:24px}}
+/* mobile: equipas em duas linhas e hero compacto */
+@media(max-width:819px){
+ .vs .t1,.vs .t2{display:block}
+ .hero{padding:14px 16px;border-radius:20px;margin-top:12px}
+ .hero:before{width:150px;height:150px;right:-60px;top:-70px}
+ .tag{padding:4px 11px;font-size:12.5px;gap:6px}
+ .hero h1{font-size:21px;line-height:1.15;margin:8px 0 0}
+ .hero p{display:none}
+ .hstats{margin-top:10px;gap:8px;flex-wrap:nowrap}
+ .hstats div{flex:1;min-width:0;padding:6px 8px;border-radius:12px}
+ .hstats b{font-size:17px;line-height:1.2}
+ .hstats span{font-size:11px;line-height:1.2;display:block}
+ .sec-h{margin-top:18px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -370,7 +385,7 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 
 <script>
 (()=>{'use strict';
-const APP_VERSION='1.1.0';
+const APP_VERSION='1.1.1';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
@@ -406,6 +421,8 @@ const NW=['Zero','Uma','Duas','Três','Quatro','Cinco','Seis','Sete','Oito','Nov
 const settled=x=>x.resultado==='acerto'||x.resultado==='falhou';
 const tipo=t=>/\bmarca\b/i.test(t)?'Equipa marca':/menos de/i.test(t)?'Menos de golos':/mais de/i.test(t)?'Mais de golos':'Outros';
 const errBox=f=>`<div class="empty">Não foi possível carregar <strong>${esc(f)}</strong>. Verifica a ligação e toca em atualizar.</div>`;
+/* "Equipa A vs Equipa B": em mobile a 2.ª equipa vai para a linha de baixo */
+const vsHtml=j=>{const m=String(j??'').split(/\s+vs\.?\s+/i);return m.length===2?`<span class="vs"><span class="t1">${esc(m[0])} <i>vs</i></span> <span class="t2">${esc(m[1])}</span></span>`:esc(j)};
 /* toast */
 let tT;
 function toast(msg,action,ms=3200){const t=$('#toast');t.innerHTML='';const s=document.createElement('span');s.textContent=msg;t.append(s);
@@ -460,7 +477,7 @@ function renderToday(){
  $('#picks').innerHTML=a.length?`<div class="shead" aria-hidden="true"><span></span><span>Jogo e aposta</span><span>Análise</span><span>Odd</span></div>`+a.map((p,i)=>{const o=Number(p.odd),c=Math.max(0,Math.min(5,Number(p.confianca)||0));return `<article class="srow" style="--ac:${ACC[i%3]}">
   <span class="sn">${i+1}</span>
   <div class="smain"><div class="smeta"><span>${ic('ball')} ${esc(p.liga)}</span><span>${ic('clock')} ${esc(p.hora)}</span></div>
-   <h3>${esc(p.jogo)}</h3>
+   <h3>${vsHtml(p.jogo)}</h3>
    <div class="stip"><span>${esc(p.mercado)}:</span><strong>${esc(p.tip)}</strong><span class="stars" role="img" aria-label="Confiança ${c} de 5">${[1,2,3,4,5].map(n=>ic('star','fill '+(n>c?'off':''))).join('')}</span></div></div>
   <p class="sana">${esc(p.analise)}</p>
   <div class="sodd"><div class="orow"><span class="odd">${odd(o)}</span><button class="sadd" data-act="add-pick" data-i="${i}" aria-label="Registar na banca" title="Registar na banca">${ic('wallet')}</button></div><span class="sgain">${money(st)} → <b>${signed(st*(o-1))}</b></span></div></article>`}).join(''):'<div class="empty">Ainda não há apostas publicadas para hoje.</div>';
