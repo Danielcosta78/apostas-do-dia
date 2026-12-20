@@ -172,9 +172,10 @@ details p{margin-top:10px;color:var(--mut);font-size:15px}
 .meter{height:10px;border-radius:99px;background:var(--bg);overflow:hidden;margin-top:6px}.meter i{display:block;height:100%;background:var(--mint)}.meter i.hot{background:var(--coral)}
 footer{padding:26px 0 8px;color:var(--mut);font-size:13px;text-align:center}
 /* toast + dialog */
-#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:#14163A;color:#fff;padding:11px 14px 11px 16px;border-radius:14px;display:flex;gap:14px;align-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 28px);box-shadow:0 14px 40px -10px rgba(0,0,0,.5);font-size:15px}
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:#14163A;color:#fff;padding:13px 14px 13px 18px;border-radius:16px;display:flex;gap:14px;align-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;width:max-content;max-width:calc(100% - 24px);box-shadow:0 14px 40px -10px rgba(0,0,0,.5);font-size:15px;line-height:1.35}
+#toast span{min-width:0}
 #toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-#toast button{background:var(--sun);color:#14163A;border:0;border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer;white-space:nowrap}
+#toast button{flex:none;background:var(--sun);color:#14163A;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
 @media(min-width:820px){#toast{bottom:28px}}
 dialog{border:0;border-radius:24px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.55);max-height:90vh;overflow:auto}
 dialog::backdrop{background:rgba(10,12,40,.62)}
@@ -385,7 +386,7 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 
 <script>
 (()=>{'use strict';
-const APP_VERSION='1.1.1';
+const APP_VERSION='1.1.2';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
