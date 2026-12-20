@@ -209,6 +209,19 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 #faqDlg .dlg{padding:18px}#faqDlg .dlg h2{font-size:18px;margin-bottom:12px}
 @media(max-width:359px){#todayActs .btn{font-size:12.5px;padding:12px 4px;gap:4px}#todayActs .btn .ic{width:16px;height:16px}}
+/* stats compactas */
+.simrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:10px}
+.simrow .field label{white-space:nowrap}
+.chips{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.chip{padding:8px 6px;text-align:center;min-width:0;font-size:11.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:699px){
+ #kpis{grid-template-columns:repeat(3,1fr);gap:8px}
+ #kpis .kpi{padding:10px 8px;text-align:center;min-width:0}
+ #kpis .kpi .ic{width:20px;height:20px;margin:0 auto 4px}
+ #kpis .kpi .num{font-size:20px}
+ #kpis .kpi span{font-size:11px;line-height:1.2;display:block}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -323,14 +336,15 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 <!-- ESTATÍSTICAS -->
 <section class="view" id="view-stats">
  <div class="sec-h"><div><h2>Estatísticas</h2><p class="sub">Calculadas a partir do histórico público.</p></div></div>
+ <div class="seg" id="statPer" role="group" aria-label="Período da análise"><button data-set="sim.per" data-v="7">7 dias</button><button data-set="sim.per" data-v="30">30 dias</button><button data-set="sim.per" data-v="90">90 dias</button><button data-set="sim.per" data-v="tudo">Tudo</button></div>
  <div class="kpis" id="kpis"></div>
  <div class="card" style="margin-top:16px">
-  <h3>Simulador de lucro</h3><p class="sub" style="margin-bottom:12px">E se tivesses seguido todas as apostas do histórico?</p>
+  <h3>Simulador de lucro</h3><p class="sub" style="margin-bottom:12px">E se tivesses seguido todas as apostas deste período?</p>
   <div class="seg" id="simMode" role="group" aria-label="Modo"><button data-set="sim.mode" data-v="fixa">Stake fixa</button><button data-set="sim.mode" data-v="composta">Juros compostos</button></div>
-  <div class="row3">
+  <div class="simrow">
    <div class="field" id="simStakeF"><label for="simStake" id="simStakeL">Stake por aposta</label><input id="simStake" inputmode="decimal"></div>
    <div class="field" id="simBankF" hidden><label for="simBank">Banca inicial</label><input id="simBank" inputmode="decimal"></div>
-   <div class="field" id="simPctF" hidden><label for="simPct">% da banca por aposta</label><input id="simPct" inputmode="decimal"></div>
+   <div class="field" id="simPctF" hidden><label for="simPct">% da banca</label><input id="simPct" inputmode="decimal"></div>
   </div>
   <div id="simChart"></div>
   <div class="chips" id="simChips"></div>
@@ -410,7 +424,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const LS='tdd:v1';
 const DEF={stake:10,currency:'€',limit:0,bank0:100,theme:'auto',betMode:'multi',hideIos:false,bets:[],
- sim:{mode:'fixa',bank:100,pct:5},
+ sim:{mode:'fixa',bank:100,pct:5,per:'tudo'},
  calc:{tab:'ganhos',mode:'multi',stake:'10',want:'50',lines:[],seeded:false,ev:{odd:'2.00',p:'55',bank:'100',frac:'0.25'}},
  hist:{res:'todos',liga:'todas',per:'tudo'}};
 function loadState(){
@@ -581,7 +595,9 @@ function rowsHtml(rows){
 }
 function renderStats(){
  if(ERR.hist&&!HIST.length){$('#kpis').innerHTML=errBox('historico.json');$('#simChart').innerHTML='';$('#simChips').innerHTML='';$('#byLiga').innerHTML='';$('#byTipo').innerHTML='';return}
- const multi=MULTI(),sc=betUnits(HIST_ASC),ok=sc.filter(x=>x.resultado==='acerto'),no=sc.length-ok.length;
+ const sper=S.sim.per,HA=HIST_ASC.filter(x=>sper==='tudo'||daysAgo(x.data)<Number(sper));
+ $$('#statPer button').forEach(b=>b.setAttribute('aria-pressed',S.sim.per===b.dataset.v));
+ const multi=MULTI(),sc=betUnits(HA),ok=sc.filter(x=>x.resultado==='acerto'),no=sc.length-ok.length;
  const rate=sc.length?ok.length/sc.length*100:0;
  let cur=0;for(let i=sc.length-1;i>=0&&sc[i].resultado==='acerto';i--)cur++;
  let best=0,run=0;for(const x of sc){if(x.resultado==='acerto'){run++;best=Math.max(best,run)}else run=0}
@@ -595,7 +611,7 @@ function renderStats(){
  const sim=simulate(sc),sroi=sim.staked?sim.profit/sim.staked*100:0;
  $('#simChart').innerHTML=lineChart(sim.series,'Lucro acumulado simulado');
  $('#simChips').innerHTML=`<div class="chip"><b class="${sim.profit>=0?'pos':'neg'}">${signed(sim.profit)}</b>Lucro</div><div class="chip"><b class="${sroi>=0?'pos':'neg'}">${(sroi>=0?'+':'')+pct(sroi)}</b>ROI</div>`+(comp?`<div class="chip"><b>${money(sim.final)}</b>Banca final</div>`:'')+`<div class="chip"><b>${money(-sim.dd)}</b>Maior quebra</div><div class="chip"><b>${money(sim.staked)}</b>Total apostado</div>`;
- const sp=HIST_ASC.filter(settled);
+ const sp=HA.filter(settled);
  $('#byLiga').innerHTML=rowsHtml(groupRows(sp,x=>x.liga));
  $('#byTipo').innerHTML=rowsHtml(groupRows(sp,x=>tipo(x.tip||'')));
  $('#simStakeL').textContent=multi?'Stake por múltipla':'Stake por aposta';
