@@ -192,6 +192,9 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 /* mobile: equipas em duas linhas e hero compacto */
 @media(max-width:819px){
  .vs .t1,.vs .t2{display:block}
+ #todayActs{flex-wrap:nowrap;gap:8px}
+ #todayActs .btn{flex:1 1 0;min-width:0;padding:12px 8px;gap:6px;font-size:14px;white-space:nowrap}
+ #todayActs .btn .ic{width:18px;height:18px;flex:none}
  .hero{padding:14px 16px;border-radius:20px;margin-top:12px}
  .hero:before{width:150px;height:150px;right:-60px;top:-70px}
  .tag{padding:4px 11px;font-size:12.5px;gap:6px}
@@ -205,6 +208,7 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 }
 footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 #faqDlg .dlg{padding:18px}#faqDlg .dlg h2{font-size:18px;margin-bottom:12px}
+@media(max-width:359px){#todayActs .btn{font-size:12.5px;padding:12px 4px;gap:4px}#todayActs .btn .ic{width:16px;height:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
