@@ -173,7 +173,7 @@ details p{margin-top:6px;color:var(--mut);font-size:13px;line-height:1.4}
 .meter{height:10px;border-radius:99px;background:var(--bg);overflow:hidden;margin-top:6px}.meter i{display:block;height:100%;background:var(--mint)}.meter i.hot{background:var(--coral)}
 footer{padding:26px 0 8px;color:var(--mut);font-size:13px;text-align:center}
 /* toast + dialog */
-#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:#14163A;color:#fff;padding:13px 14px 13px 18px;border-radius:16px;display:flex;gap:14px;align-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;width:max-content;max-width:calc(100% - 24px);box-shadow:0 14px 40px -10px rgba(0,0,0,.5);font-size:15px;line-height:1.35}
+#toast{position:fixed;top:auto;right:auto;height:auto;margin:0;border:0;overflow:visible;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:#14163A;color:#fff;padding:13px 14px 13px 18px;border-radius:16px;display:flex;gap:14px;align-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;width:max-content;max-width:calc(100% - 24px);box-shadow:0 14px 40px -10px rgba(0,0,0,.5);font-size:15px;line-height:1.35}
 #toast span{min-width:0}
 #toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #toast button{flex:none;background:var(--sun);color:#14163A;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
@@ -382,7 +382,7 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 
 <footer><div class="wrap"><button class="btn line sm" data-act="faq"><svg class="ic"><use href="#i-help"/></svg>Perguntas frequentes</button><br><span class="fcopy">© <span id="yr"></span> Tips do Dia · v<span id="ver"></span><br>Conteúdo informativo. Não é aconselhamento financeiro.</span></div></footer>
 
-<div id="toast" role="status" aria-live="polite"></div>
+<div id="toast" role="status" aria-live="polite" popover="manual"></div>
 
 <dialog id="faqDlg" aria-labelledby="faqT"><div class="dlg">
  <h2 id="faqT">Perguntas frequentes <button class="ibtn" data-act="faq-close" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></h2>
@@ -479,7 +479,8 @@ const vsHtml=j=>{const m=String(j??'').split(/\s+vs\.?\s+/i);return m.length===2
 let tT;
 function toast(msg,action,ms=3200){const t=$('#toast');t.innerHTML='';const s=document.createElement('span');s.textContent=msg;t.append(s);
  if(action){const b=document.createElement('button');b.textContent=action.label;b.onclick=()=>{t.classList.remove('on');action.fn()};t.append(b)}
- t.classList.add('on');clearTimeout(tT);if(ms)tT=setTimeout(()=>t.classList.remove('on'),ms)}
+ try{if(t.showPopover){if(t.matches(':popover-open'))t.hidePopover();t.showPopover()}}catch{}
+ void t.offsetWidth;t.classList.add('on');clearTimeout(tT);if(ms)tT=setTimeout(()=>t.classList.remove('on'),ms)}
 /* dados */
 let TODAY=null,HIST=[],HIST_ASC=[];const ERR={today:false,hist:false};
 const picks=()=>(TODAY&&Array.isArray(TODAY.apostas)?TODAY.apostas:[]);
