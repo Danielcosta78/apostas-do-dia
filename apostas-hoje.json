@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada 80% de pelo menos três golos.",
+      "analise": "Probabilidade estimada 80% de o Brighton marcar pelo menos dois golos.",
       "confianca": 4,
-      "hora": "14:30",
+      "hora": "14:00",
       "id": 1,
-      "jogo": "Bayer Leverkusen vs Eintracht Frankfurt",
-      "liga": "Bundesliga",
+      "jogo": "Brighton vs Ipswich Town",
+      "liga": "Premier League",
       "mercado": "Mais/Menos golos",
-      "odd": 1.2,
-      "tip": "Mais de 2.5 golos"
+      "odd": 1.35,
+      "tip": "Brighton marca mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada 86% de pelo menos dois golos.",
+      "analise": "Probabilidade estimada 88% de pelo menos dois golos.",
       "confianca": 5,
-      "hora": "17:00",
+      "hora": "14:30",
       "id": 2,
-      "jogo": "AC Milan vs Como 1907",
-      "liga": "Serie A",
+      "jogo": "SC Freiburg vs VfB Stuttgart",
+      "liga": "Bundesliga",
       "mercado": "Mais/Menos golos",
-      "odd": 1.22,
+      "odd": 1.17,
       "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada 92% de pelo menos três golos.",
+      "analise": "Probabilidade estimada 90% de pelo menos dois golos.",
       "confianca": 5,
-      "hora": "20:00",
+      "hora": "15:45",
       "id": 3,
-      "jogo": "FC Barcelona vs Real Sociedad",
-      "liga": "La Liga",
+      "jogo": "Go Ahead Eagles vs Ajax",
+      "liga": "Eredivisie",
       "mercado": "Mais/Menos golos",
-      "odd": 1.16,
-      "tip": "Mais de 2.5 golos"
+      "odd": 1.09,
+      "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-19T09:55:00",
-  "data": "2026-12-19"
+  "atualizadoEm": "2026-12-20T09:51:00",
+  "data": "2026-12-20"
 }

@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-19",
+      "jogo": "FC Barcelona vs Real Sociedad",
+      "liga": "La Liga",
+      "odd": 1.16,
+      "placar": "3-0",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-19",
+      "jogo": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "liga": "Bundesliga",
+      "odd": 1.2,
+      "placar": "4-1",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-19",
+      "jogo": "AC Milan vs Como 1907",
+      "liga": "Serie A",
+      "odd": 1.22,
+      "placar": "1-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-18",
       "jogo": "Telstar vs Willem II",
       "liga": "Eredivisie",
