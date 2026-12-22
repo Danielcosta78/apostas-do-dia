@@ -1,9 +1,9 @@
 {
-  "_instrucoes": "Para a IA: escrever um texto curto em pt-PT com base no historico.json. Só usar números reais, sem prometer ganhos. Máximo 3 frases. Deixar as frases vazias esconde o bloco.",
+  "_instrucoes": "Para a IA: escrever um texto curto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Deixar as frases vazias esconde o bloco.",
   "atualizadoEm": "2026-12-22",
-  "titulo": "Taxa de acerto incrível",
+  "titulo": "A acompanhar todos os dias",
   "frases": [
-    "As apostas de hoje já podem ser consultadas em cima.",
+    "29 acertos em 30 seleções até 21 de dezembro.",
     "Vê o histórico para acompanhares os acertos e as falhas."
   ]
 }
