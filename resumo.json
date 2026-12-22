@@ -1,9 +1,0 @@
-{
-  "_instrucoes": "Para a IA: escrever um resumo curto em pt-PT com base no historico.json. Só usar números reais, sem prometer ganhos. Máximo 3 frases. Deixar titulo e frases vazios esconde o bloco.",
-  "atualizadoEm": "2026-12-22",
-  "titulo": "Resumo do dia",
-  "frases": [
-    "As apostas de hoje já podem ser consultadas em baixo.",
-    "Vê o histórico para acompanhares os acertos e as falhas."
-  ]
-}
