@@ -40,8 +40,8 @@ Muda `VERSION` no topo de `sw.js` (por exemplo `v1.0.1`) para os utilizadores re
 | `sw.js` | Service worker (offline e atualizações) |
 | `icons/` | Ícones SVG (normal, maskable e monocromático) |
 | `apostas-hoje.json` | As apostas do dia. |
-| `historico.json` | apostas passadas, com  `resultado` `"acerto"` ou `"falhou"`. |
-| `texto.json` | texto informativo, resumo do histórico ou informações. |
+| `historico.json` | Apostas passadas, com  `resultado` `"acerto"` ou `"falhou"`. |
+| `texto.json` | Texto informativo, resumo do histórico ou informações. |
 
 ## Publicar
 
