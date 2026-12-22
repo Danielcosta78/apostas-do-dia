@@ -23,6 +23,7 @@ Edita apenas estes dois ficheiros (o formato mantém-se igual):
 
 - `apostas-hoje.json`: as apostas do dia.
 - `historico.json`: apostas passadas, com `resultado` `"acerto"` ou `"falhou"`.
+- `texto.json`: texto informativo, resumo do histórico ou informações.
 
 A app vai buscar sempre a versão mais recente quando há ligação.
 
@@ -38,6 +39,9 @@ Muda `VERSION` no topo de `sw.js` (por exemplo `v1.0.1`) para os utilizadores re
 | `manifest.webmanifest` | Nome, cores, ícones e atalhos da PWA |
 | `sw.js` | Service worker (offline e atualizações) |
 | `icons/` | Ícones SVG (normal, maskable e monocromático) |
+| `apostas-hoje.json` | As apostas do dia. |
+| `historico.json` | Apostas passadas, com  `resultado` `"acerto"` ou `"falhou"`. |
+| `texto.json` | Texto informativo, resumo do histórico ou informações. |
 
 ## Publicar
 

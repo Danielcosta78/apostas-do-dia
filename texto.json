@@ -1,0 +1,9 @@
+{
+  "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco.",
+  "atualizadoEm": "2026-12-22",
+  "titulo": "A acompanhar todos os dias",
+  "frases": [
+    "29 acertos em 30 seleções até 21 de dezembro.",
+    "Vê o histórico para acompanhares os acertos e as falhas."
+  ]
+}
