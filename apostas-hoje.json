@@ -1,39 +1,28 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada 89% de pelo menos três golos.",
-      "confianca": 5,
+      "analise": "Probabilidade estimada 72% de o Académico de Viseu marcar pelo menos um golo.",
+      "confianca": 4,
       "hora": "18:45",
       "id": 1,
-      "jogo": "Rio Ave vs Benfica",
+      "jogo": "SC Braga vs Académico de Viseu",
+      "liga": "Primeira Liga",
+      "mercado": "Total de golos da equipa visitante",
+      "odd": 1.53,
+      "tip": "Académico de Viseu marca (mais de 0.5 golos)"
+    },
+    {
+      "analise": "Probabilidade estimada 87% de pelo menos dois golos.",
+      "confianca": 5,
+      "hora": "20:45",
+      "id": 2,
+      "jogo": "Sporting CP vs Estoril Praia",
       "liga": "Primeira Liga",
       "mercado": "Mais/Menos golos",
-      "odd": 1.24,
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "analise": "Probabilidade estimada 94% de pelo menos dois golos.",
-      "confianca": 5,
-      "hora": "20:00",
-      "id": 2,
-      "jogo": "Chelsea vs Aston Villa",
-      "liga": "Premier League",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.16,
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "analise": "Probabilidade estimada 78% de pelo menos dois golos.",
-      "confianca": 4,
-      "hora": "20:00",
-      "id": 3,
-      "jogo": "Athletic Bilbao vs Real Betis",
-      "liga": "La Liga",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.18,
+      "odd": 1.1,
       "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-21T09:48:36",
-  "data": "2026-12-21"
+  "atualizadoEm": "2026-12-22T09:47:34",
+  "data": "2026-12-22"
 }

@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-21",
+      "jogo": "Athletic Bilbao vs Real Betis",
+      "liga": "La Liga",
+      "odd": 1.18,
+      "placar": "2-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-21",
+      "jogo": "Chelsea vs Aston Villa",
+      "liga": "Premier League",
+      "odd": 1.16,
+      "placar": "0-2",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-21",
+      "jogo": "Rio Ave vs Benfica",
+      "liga": "Primeira Liga",
+      "odd": 1.24,
+      "placar": "2-5",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
       "data": "2026-12-20",
       "jogo": "Go Ahead Eagles vs Ajax",
       "liga": "Eredivisie",
