@@ -23,6 +23,7 @@ Edita apenas estes dois ficheiros (o formato mantém-se igual):
 
 - `apostas-hoje.json`: as apostas do dia.
 - `historico.json`: apostas passadas, com `resultado` `"acerto"` ou `"falhou"`.
+- `texto.json`: texto informativo, resumo do histórico ou informações.
 
 A app vai buscar sempre a versão mais recente quando há ligação.
 
