@@ -112,7 +112,7 @@ button{font:inherit;color:inherit}
 .note .ic{margin-top:2px}.note button{margin-left:auto}
 .warn{display:flex;gap:14px;background:rgba(255,201,60,.18);border-radius:16px;padding:16px 18px;margin-top:28px;font-size:14px}
 .warn .ic{flex:none;width:26px;height:26px;color:#C99400}
-/* resumo (resumo.json) */
+/* resumo (texto.json) */
 .resumo{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .rcard{display:flex;gap:14px;padding:20px;border-radius:var(--r);color:#fff;background:linear-gradient(135deg,#2B2FD9,#5B2FD9 55%,#B02FD9);box-shadow:0 14px 40px -24px rgba(91,47,217,.9)}
 .rcard .ri{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.18);color:var(--sun);font-size:19px}
@@ -499,7 +499,7 @@ async function fetchJSON(f){
 }
 async function loadAll(manual){
  const btn=$('#btnRefresh');btn.classList.add('spin');
- fetchJSON('resumo.json').then(renderResumo).catch(()=>{});
+ fetchJSON('texto.json').then(renderResumo).catch(()=>{});
  const [a,b]=await Promise.allSettled([fetchJSON('apostas-hoje.json'),fetchJSON('historico.json')]);
  if(a.status==='fulfilled'&&a.value){TODAY=a.value;ERR.today=false}else ERR.today=true;
  if(b.status==='fulfilled'&&b.value){
