@@ -237,8 +237,10 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 .rcard{position:relative;overflow:hidden;min-height:340px}
 .rcard>.ri,.rcard>#resumoTxt{position:relative;z-index:1}
 #soft-shadows{position:absolute;inset:0}
-#soft-shadows,#soft-shadows *{pointer-events:none!important}
-#soft-shadows:has(canvas)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,58,.88),rgba(14,16,58,.7) 45%,transparent 80%)}
+#soft-shadows,#soft-shadows *{touch-action:pan-y!important}
+#soft-shadows canvas{cursor:grab}
+.rcard>.ri,.rcard>#resumoTxt{pointer-events:none}
+#soft-shadows:has(canvas)::after{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,58,.88),rgba(14,16,58,.7) 45%,transparent 80%)}
 </style>
 </head>
 <body>
@@ -898,7 +900,7 @@ renderAll();loadAll();registerSW();
             shape([2.5, 0, 1], 'boxGeometry', [0.5, 0.5, 0.5], 'indianred', [0, Math.PI / 4, 0]),
             h(AccumulativeShadows, { temporal: true, frames: 100, color: 'orange', colorBlend: 2, toneMapped: true, alphaTest: 0.75, opacity: 2, scale: 12 },
               h(RandomizedLight, { intensity: Math.PI, amount: 8, radius: 4, ambient: 0.5, position: [5, 5, -10], bias: 0.001 }))),
-          h(OrbitControls, { target: [0, 1.8, 0], minPolarAngle: 0, maxPolarAngle: Math.PI / 2 }),
+          h(OrbitControls, { enableZoom: false, enablePan: false, target: [0, 1.8, 0], minPolarAngle: 0, maxPolarAngle: Math.PI / 2 }),
           h(Environment, { preset: 'city' })));
     }
 
