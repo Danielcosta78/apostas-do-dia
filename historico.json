@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-23",
+      "jogo": "Galatasaray vs Muşspor",
+      "liga": "Taça da Turquia",
+      "odd": 1.17,
+      "placar": "7-0",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-23",
+      "jogo": "PAOK vs AEL Larissa",
+      "liga": "Taça da Grécia",
+      "odd": 1.11,
+      "placar": "4-0",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-23",
+      "jogo": "Al-Ahli vs Al-Nassr",
+      "liga": "Supertaça Saudita",
+      "odd": 1.13,
+      "placar": "1-3",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-22",
       "jogo": "Sporting CP vs Estoril Praia",
       "liga": "Primeira Liga",
