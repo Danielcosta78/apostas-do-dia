@@ -1,6 +1,24 @@
 {
   "historico": [
     {
+      "data": "2026-12-22",
+      "jogo": "Sporting CP vs Estoril Praia",
+      "liga": "Primeira Liga",
+      "odd": 1.1,
+      "placar": "3-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-22",
+      "jogo": "SC Braga vs Académico de Viseu",
+      "liga": "Primeira Liga",
+      "odd": 1.53,
+      "placar": "3-2",
+      "resultado": "acerto",
+      "tip": "Académico de Viseu marca (mais de 0.5 golos)"
+    },
+    {
       "data": "2026-12-21",
       "jogo": "Athletic Bilbao vs Real Betis",
       "liga": "La Liga",

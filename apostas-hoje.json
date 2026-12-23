@@ -1,28 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada 72% de o Académico de Viseu marcar pelo menos um golo.",
+      "analise": "Probabilidade estimada 75% de pelo menos dois golos.",
       "confianca": 4,
-      "hora": "18:45",
+      "hora": "16:00",
       "id": 1,
-      "jogo": "SC Braga vs Académico de Viseu",
-      "liga": "Primeira Liga",
-      "mercado": "Total de golos da equipa visitante",
-      "odd": 1.53,
-      "tip": "Académico de Viseu marca (mais de 0.5 golos)"
+      "jogo": "Al-Ahli vs Al-Nassr",
+      "liga": "Supertaça Saudita",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.13,
+      "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada 87% de pelo menos dois golos.",
-      "confianca": 5,
-      "hora": "20:45",
+      "analise": "Probabilidade estimada 80% de pelo menos dois golos.",
+      "confianca": 4,
+      "hora": "17:00",
       "id": 2,
-      "jogo": "Sporting CP vs Estoril Praia",
-      "liga": "Primeira Liga",
+      "jogo": "PAOK vs AEL Larissa",
+      "liga": "Taça da Grécia",
       "mercado": "Mais/Menos golos",
-      "odd": 1.1,
+      "odd": 1.11,
       "tip": "Mais de 1.5 golos"
+    },
+    {
+      "analise": "Probabilidade estimada 72% de pelo menos três golos.",
+      "confianca": 4,
+      "hora": "17:30",
+      "id": 3,
+      "jogo": "Galatasaray vs Muşspor",
+      "liga": "Taça da Turquia",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.17,
+      "tip": "Mais de 2.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-22T09:47:34",
-  "data": "2026-12-22"
+  "atualizadoEm": "2026-12-23T09:54:50",
+  "data": "2026-12-23"
 }
