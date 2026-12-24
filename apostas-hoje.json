@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada 75% de pelo menos dois golos.",
+      "analise": "Probabilidade estimada 82% de pelo menos dois golos.",
+      "confianca": 4,
+      "hora": "14:00",
+      "id": 1,
+      "jogo": "Göztepe vs Çorum FK",
+      "liga": "Taça da Turquia",
+      "mercado": "Mais/Menos golos",
+      "odd": 1.15,
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "analise": "Probabilidade estimada 75% de pelo menos três golos.",
       "confianca": 4,
       "hora": "16:00",
-      "id": 1,
-      "jogo": "Al-Ahli vs Al-Nassr",
-      "liga": "Supertaça Saudita",
-      "mercado": "Mais/Menos golos",
-      "odd": 1.13,
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "analise": "Probabilidade estimada 80% de pelo menos dois golos.",
-      "confianca": 4,
-      "hora": "17:00",
       "id": 2,
-      "jogo": "PAOK vs AEL Larissa",
-      "liga": "Taça da Grécia",
+      "jogo": "Trabzonspor vs Sebat Gençlikspor",
+      "liga": "Taça da Turquia",
       "mercado": "Mais/Menos golos",
-      "odd": 1.11,
-      "tip": "Mais de 1.5 golos"
+      "odd": 1.08,
+      "tip": "Mais de 2.5 golos"
     },
     {
-      "analise": "Probabilidade estimada 72% de pelo menos três golos.",
+      "analise": "Probabilidade estimada 80% de pelo menos três golos.",
       "confianca": 4,
       "hora": "17:30",
       "id": 3,
-      "jogo": "Galatasaray vs Muşspor",
+      "jogo": "Beşiktaş vs Eskişehirspor",
       "liga": "Taça da Turquia",
       "mercado": "Mais/Menos golos",
-      "odd": 1.17,
+      "odd": 1.08,
       "tip": "Mais de 2.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-23T09:54:50",
-  "data": "2026-12-23"
+  "atualizadoEm": "2026-12-24T12:36:24",
+  "data": "2026-12-24"
 }
