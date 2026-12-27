@@ -1,6 +1,78 @@
 {
   "historico": [
     {
+      "data": "2026-12-26",
+      "jogo": "Tottenham vs Bournemouth",
+      "liga": "Premier League",
+      "odd": 1.21,
+      "placar": "1-0",
+      "resultado": "falhou",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-26",
+      "jogo": "Everton vs Sunderland",
+      "liga": "Premier League",
+      "odd": 1.32,
+      "placar": "0-2",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-26",
+      "jogo": "West Ham vs Norwich",
+      "liga": "Championship",
+      "odd": 1.18,
+      "placar": "1-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-25",
+      "jogo": "Persepolis vs Chadormalu",
+      "liga": "Liga Irão",
+      "odd": 1.27,
+      "placar": "1-0",
+      "resultado": "falhou",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-25",
+      "jogo": "Al Jazira vs Al Dhafra",
+      "liga": "Liga Emirados Árabes Unidos",
+      "odd": 1.1,
+      "placar": "2-0",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-24",
+      "jogo": "Göztepe vs Çorum FK",
+      "liga": "Taça da Turquia",
+      "odd": 1.15,
+      "placar": "0-1",
+      "resultado": "falhou",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-24",
+      "jogo": "Trabzonspor vs Sebat Gençlikspor",
+      "liga": "Taça da Turquia",
+      "odd": 1.08,
+      "placar": "4-1",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
+      "data": "2026-12-24",
+      "jogo": "Beşiktaş vs Eskişehirspor",
+      "liga": "Taça da Turquia",
+      "odd": 1.08,
+      "placar": "5-0",
+      "resultado": "acerto",
+      "tip": "Mais de 2.5 golos"
+    },
+    {
       "data": "2026-12-23",
       "jogo": "Galatasaray vs Muşspor",
       "liga": "Taça da Turquia",
