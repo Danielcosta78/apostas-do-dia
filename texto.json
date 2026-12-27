@@ -2,8 +2,9 @@
   "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco",
   "atualizadoEm": "2026-12-27",
   "frases": [
-    "39 acertos em 43 seleções até 26 de dezembro.",
-    "Vê o histórico para acompanhares os acertos e as falhas."
+    "Hoje entraram as três seleções: Coventry-Chelsea, Santa Clara-Estrela e Manchester United-Forest.",
+    "No histórico vão 42 acertos em 46 seleções.",
+    "Amanhã há novas escolhas. Vê o histórico completo para acompanhares os resultados."
   ],
-  "titulo": "39 acertos em 43 seleções"
+  "titulo": "Três jogos, três acertos hoje"
 }
