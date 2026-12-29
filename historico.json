@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-28",
+      "jogo": "Marítimo vs Braga",
+      "liga": "Liga Portugal",
+      "odd": 1.22,
+      "placar": "0-2",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-28",
+      "jogo": "Al Ahly vs Al Ittihad Alexandria",
+      "liga": "Egito",
+      "odd": 1.24,
+      "placar": "3-0",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-28",
+      "jogo": "Porto vs Nacional",
+      "liga": "Liga Portugal",
+      "odd": 1.09,
+      "placar": "3-1",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-27",
       "jogo": "Coventry City vs Chelsea",
       "liga": "Premier League",

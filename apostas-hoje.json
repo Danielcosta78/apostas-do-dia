@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada de 82% para pelo menos dois golos.",
+      "analise": "Probabilidade estimada de 81% para pelo menos dois golos.",
       "confianca": 4,
-      "hora": "18:00",
+      "hora": "18:45",
       "id": 1,
-      "jogo": "Marítimo vs Braga",
+      "jogo": "Casa Pia vs Famalicão",
       "liga": "Liga Portugal",
       "mercado": "Total de golos",
-      "odd": 1.22,
+      "odd": 1.33,
       "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada de 74% para pelo menos dois golos.",
+      "analise": "Probabilidade estimada de 88% para no máximo três golos.",
       "confianca": 4,
-      "hora": "18:00",
+      "hora": "19:30",
       "id": 2,
-      "jogo": "Al Ahly vs Al Ittihad Alexandria",
-      "liga": "Egito",
+      "jogo": "Hull City vs Leeds United",
+      "liga": "Premier League",
       "mercado": "Total de golos",
-      "odd": 1.24,
-      "tip": "Mais de 1.5 golos"
+      "odd": 1.25,
+      "tip": "Menos de 3.5 golos"
     },
     {
-      "analise": "Probabilidade estimada de 90% para pelo menos dois golos.",
-      "confianca": 5,
-      "hora": "20:45",
+      "analise": "Probabilidade estimada de 87% para pelo menos dois golos.",
+      "confianca": 4,
+      "hora": "20:00",
       "id": 3,
-      "jogo": "Porto vs Nacional",
-      "liga": "Liga Portugal",
+      "jogo": "Birmingham City vs Cardiff City",
+      "liga": "Championship",
       "mercado": "Total de golos",
       "odd": 1.09,
       "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-28",
-  "data": "2026-12-28"
+  "atualizadoEm": "2026-12-29",
+  "data": "2026-12-29"
 }
