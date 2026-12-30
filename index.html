@@ -107,6 +107,7 @@ button{font:inherit;color:inherit}
  .shead span:last-child{text-align:right}
  .srow{grid-template-columns:30px minmax(0,1fr) minmax(0,1.3fr) 130px;grid-template-areas:"n main ana odd";align-items:center;gap:12px}
 }
+.cbox+.cbox{margin-top:30px}.cname{font-size:17px;margin:0 2px 8px}
 .upd{margin-top:14px;color:var(--mut);font-size:14px}
 .note{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--blue2) 12%,transparent);border-radius:16px;padding:14px 16px;margin-top:16px;font-size:14px}
 .note .ic{margin-top:2px}.note button{margin-left:auto}
@@ -197,9 +198,9 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 /* mobile: equipas em duas linhas e hero compacto */
 @media(max-width:819px){
  .vs .t1,.vs .t2{display:block}
- #todayActs{flex-wrap:nowrap;gap:8px}
- #todayActs .btn{flex:1 1 0;min-width:0;padding:12px 8px;gap:6px;font-size:14px;white-space:nowrap}
- #todayActs .btn .ic{width:18px;height:18px;flex:none}
+ .todayActs{flex-wrap:nowrap;gap:8px}
+ .todayActs .btn{flex:1 1 0;min-width:0;padding:12px 8px;gap:6px;font-size:14px;white-space:nowrap}
+ .todayActs .btn .ic{width:18px;height:18px;flex:none}
  .hero{padding:14px 16px;border-radius:20px;margin-top:12px}
  .hero:before{width:150px;height:150px;right:-60px;top:-70px}
  .tag{padding:4px 11px;font-size:12.5px;gap:6px}
@@ -213,7 +214,7 @@ dialog::backdrop{background:rgba(10,12,40,.62)}
 }
 footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
 #faqDlg .dlg{padding:18px}#faqDlg .dlg h2{font-size:18px;margin-bottom:12px}
-@media(max-width:359px){#todayActs .btn{font-size:12.5px;padding:12px 4px;gap:4px}#todayActs .btn .ic{width:16px;height:16px}}
+@media(max-width:359px){.todayActs .btn{font-size:12.5px;padding:12px 4px;gap:4px}.todayActs .btn .ic{width:16px;height:16px}}
 /* stats compactas */
 .simrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:10px}
 .simrow .field label{white-space:nowrap}
@@ -295,8 +296,7 @@ footer .btn{margin-bottom:14px}.fcopy{display:inline-block}
  <div class="note" id="iosHint" hidden><svg class="ic"><use href="#i-download"/></svg><div>Para instalar no iPhone: toca em <strong>Partilhar</strong> e depois em <strong>Adicionar ao ecrã principal</strong>.</div><button class="btn line sm" data-act="ios-dismiss">OK</button></div>
  <div class="hero" id="hero"></div>
  <div class="sec-h"><h2>As apostas de hoje</h2><button class="btn line sm" data-act="share"><svg class="ic"><use href="#i-share"/></svg>Partilhar</button></div>
- <div class="slip"><div class="picks" id="picks"></div><div class="combo" id="combo"></div></div>
- <div class="btn-row" id="todayActs"></div>
+ <div id="todayList"></div>
  <p class="upd" id="upd"></p>
  <section class="resumo" id="resumo" aria-labelledby="resumoT" hidden>
   <div class="sec-h" style="margin-top:0"><h2 id="resumoT">Resumo</h2></div>
@@ -527,7 +527,7 @@ function renderResumo(j){
  $('#resumoT').textContent=(j&&j.titulo)||'Resumo';
  $('#resumoTxt').innerHTML=f.map(t=>`<p>${esc(t)}</p>`).join('');
 }
-function useToday(){const g=groups()[0];S.calc.lines=(g?g.apostas:[]).map(p=>({odd:String(p.odd),label:p.jogo||''}))}
+function useToday(i=0){const g=groups()[i];S.calc.lines=(g?g.apostas:[]).map(p=>({odd:String(p.odd),label:p.jogo||''}))}
 /* gráfico */
 function lineChart(vals,label){
  if(vals.length<2)return '<div class="empty">Ainda há poucos dados para desenhar o gráfico.</div>';
@@ -543,26 +543,30 @@ function lineChart(vals,label){
 }
 /* HOJE */
 const ACC=['var(--blue2)','var(--coral)','var(--mint)'];
-function renderToday(){
- const a=picks();
- if(ERR.today&&!TODAY){$('#hero').innerHTML='';$('#picks').innerHTML=errBox('apostas-hoje.json');$('#combo').hidden=true;$('#todayActs').innerHTML='';$('#upd').textContent='';return}
- const sc=betUnits(HIST_ASC).reverse(),w=sc.filter(x=>x.resultado==='acerto').length,rate=sc.length?Math.round(w/sc.length*100):0;
- let streak=0;for(const x of sc){if(x.resultado==='acerto')streak++;else break}
- const gs=groups(),combs=gs.map(c=>c.apostas.reduce((x,p)=>x*Number(p.odd),1)),comb=combs[0]||1,st=S.stake,multi=MULTI();
- $('#hero').innerHTML=`<span class="tag">${ic('bolt')}${esc(TODAY&&TODAY.data?fmtLong(TODAY.data):'Hoje')}</span>
-  <h1>${esc(NW[gs.length]||gs.length)} ${gs.length===1?'combinada':'combinadas'} para hoje</h1>
-  <p>Cada escolha vem com análise, odd e nível de confiança. Aposta apenas o que podes perder.</p>
-  <div class="hstats"><div><b>${a.length?(multi?combs.map(odd).join(' · '):odd(a.reduce((x,p)=>x+Number(p.odd),0)/a.length)):'–'}</b><span>${multi?(gs.length===1?'Odd combinada':'Odds combinadas'):'Odd média'}</span></div><div><b>${rate}%</b><span>Taxa de acerto</span></div><div><b>${streak}</b><span>Acertos seguidos</span></div></div>`;
- $('#picks').innerHTML=a.length?gs.map((c,gi)=>`<div class="shead" aria-hidden="true"><span></span><span>${esc(c.nome||('Combinada '+(gi+1)))} · odd ${odd(combs[gi])}</span><span>Análise</span><span>Odd</span></div>`+c.apostas.map((p,i)=>{const o=Number(p.odd),c=Math.max(0,Math.min(5,Number(p.confianca)||0));return `<article class="srow" style="--ac:${ACC[i%3]}">
+function comboHtml(c,ci){
+ const a=c.apostas,st=S.stake,multi=MULTI(),comb=a.reduce((x,p)=>x*Number(p.odd),1),nome=c.nome||'Combinada '+(ci+1);
+ const rows=`<div class="shead" aria-hidden="true"><span></span><span>Jogo e aposta</span><span>Análise</span><span>Odd</span></div>`+a.map((p,i)=>{const o=Number(p.odd),n=Math.max(0,Math.min(5,Number(p.confianca)||0));return `<article class="srow" style="--ac:${ACC[i%3]}">
   <span class="sn">${i+1}</span>
   <div class="smain"><div class="smeta"><span>${ic('ball')} ${esc(p.liga)}</span><span>${ic('clock')} ${esc(p.hora)}</span></div>
    <h3>${vsHtml(p.jogo)}</h3>
-   <div class="stip"><span>${esc(p.mercado)}:</span><strong>${esc(p.tip)}</strong><span class="stars" role="img" aria-label="Confiança ${c} de 5">${[1,2,3,4,5].map(n=>ic('star','fill '+(n>c?'off':''))).join('')}</span></div></div>
+   <div class="stip"><span>${esc(p.mercado)}:</span><strong>${esc(p.tip)}</strong><span class="stars" role="img" aria-label="Confiança ${n} de 5">${[1,2,3,4,5].map(k=>ic('star','fill '+(k>n?'off':''))).join('')}</span></div></div>
   <p class="sana">${esc(p.analise)}</p>
-  <div class="sodd"><div class="orow"><span class="odd">${odd(o)}</span>${multi?'':`<button class="sadd" data-act="add-pick" data-i="${i}" aria-label="Registar na banca" title="Registar na banca">${ic('wallet')}</button>`}</div>${multi?'':`<span class="sgain">${money(st)} → <b>${signed(st*(o-1))}</b></span>`}</div></article>`}).join('')).join(''):'<div class="empty">Ainda não há apostas publicadas para hoje.</div>';
- const cb=$('#combo');cb.hidden=!a.length;
- cb.innerHTML=multi?`<div><strong>${gs.length} ${gs.length===1?'múltipla':'múltiplas'} · ${a.length} apostas</strong><span>${gs.map((c,gi)=>esc(c.nome||('Combinada '+(gi+1)))+' @ '+odd(combs[gi])).join(' · ')} · com ${money(st)} em cada</span></div><div class="num">${combs.map(odd).join(' · ')}</div>`:`<div><strong>${a.length} ${a.length===1?'aposta individual':'apostas individuais'}</strong><span>${money(st)} em cada · se todas acertarem: ${signed(st*a.reduce((x,p)=>x+Number(p.odd)-1,0))}</span></div><div class="num">${a.length}×</div>`;
- $('#todayActs').innerHTML=a.length?`<button class="btn blue" data-act="calc-today">${ic('calc')} Calcular ganhos</button><button class="btn line" data-act="add-combo">${ic('wallet')} ${multi?'Registar múltiplas':'Registar todas'}</button>`:'';
+  <div class="sodd"><div class="orow"><span class="odd">${odd(o)}</span>${multi?'':`<button class="sadd" data-act="add-pick" data-c="${ci}" data-i="${i}" aria-label="Registar na banca" title="Registar na banca">${ic('wallet')}</button>`}</div>${multi?'':`<span class="sgain">${money(st)} → <b>${signed(st*(o-1))}</b></span>`}</div></article>`}).join('');
+ const foot=multi?`<div><strong>Múltipla de ${a.length} ${a.length===1?'aposta':'apostas'}</strong><span>Se uma falhar, a múltipla perde · com ${money(st)}: ${signed(st*(comb-1))}</span></div><div class="num">${odd(comb)}</div>`:`<div><strong>${a.length} ${a.length===1?'aposta individual':'apostas individuais'}</strong><span>${money(st)} em cada · se todas acertarem: ${signed(st*a.reduce((x,p)=>x+Number(p.odd)-1,0))}</span></div><div class="num">${a.length}×</div>`;
+ return `<section class="cbox"><h3 class="cname">${esc(nome)}</h3><div class="slip"><div>${rows}</div><div class="combo">${foot}</div></div>
+  <div class="btn-row todayActs"><button class="btn blue" data-act="calc-today" data-i="${ci}">${ic('calc')} Calcular ganhos</button><button class="btn line" data-act="add-combo" data-i="${ci}">${ic('wallet')} ${multi?'Registar múltipla':'Registar todas'}</button></div></section>`;
+}
+function renderToday(){
+ const box=$('#todayList');
+ if(ERR.today&&!TODAY){$('#hero').innerHTML='';box.innerHTML=errBox('apostas-hoje.json');$('#upd').textContent='';return}
+ const sc=betUnits(HIST_ASC).reverse(),w=sc.filter(x=>x.resultado==='acerto').length,rate=sc.length?Math.round(w/sc.length*100):0;
+ let streak=0;for(const x of sc){if(x.resultado==='acerto')streak++;else break}
+ const gs=groups(),a=picks(),multi=MULTI();
+ $('#hero').innerHTML=`<span class="tag">${ic('bolt')}${esc(TODAY&&TODAY.data?fmtLong(TODAY.data):'Hoje')}</span>
+  <h1>${esc(NW[gs.length]||gs.length)} ${gs.length===1?'combinada':'combinadas'} para hoje</h1>
+  <p>Cada escolha vem com análise, odd e nível de confiança. Aposta apenas o que podes perder.</p>
+  <div class="hstats"><div><b>${a.length}</b><span>Apostas</span></div><div><b>${rate}%</b><span>Taxa de acerto</span></div><div><b>${streak}</b><span>Acertos seguidos</span></div></div>`;
+ box.innerHTML=a.length?gs.map(comboHtml).join(''):'<div class="slip"><div class="empty">Ainda não há apostas publicadas para hoje.</div></div>';
  if(TODAY){const d=new Date(TODAY.atualizadoEm||TODAY.data);$('#upd').innerHTML=isNaN(d)?'':`${ic('bell')} Atualizado a ${d.toLocaleDateString('pt-PT',{day:'2-digit',month:'long',year:'numeric'})} às ${d.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'})}`}
 }
 async function share(){
@@ -773,9 +777,9 @@ function show(t){
 function renderAll(){renderToday();renderHist();renderStats();renderCalc();renderBank()}
 const RENDER={hist:renderHist,calc:renderCalc,sim:renderStats};
 const ACT={
- 'add-pick':el=>{const p=picks()[+el.dataset.i];if(p&&addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))toast('Registada na tua banca',{label:'Ver',fn:()=>show('banca')})},
- 'add-combo':()=>{const a=picks();if(!a.length)return;if(!MULTI()){let n=0;for(const p of a){if(addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))n++;else break}if(n)toast(n===1?'Registada na tua banca':`${n} apostas registadas`,{label:'Ver',fn:()=>show('banca')});return}let n=0;for(const c of groups()){if(addBet({desc:(c.nome||'Múltipla')+': '+c.apostas.map(p=>p.jogo).join(' + '),stake:S.stake,odd:c.apostas.reduce((x,p)=>x*Number(p.odd),1)}))n++;else break}if(n)toast(n===1?'Múltipla registada':n+' múltiplas registadas',{label:'Ver',fn:()=>show('banca')})},
- 'calc-today':()=>{useToday();S.calc.tab='ganhos';S.calc.mode=MULTI()?'multi':'simples';S.calc.stake=String(S.stake);persist();renderCalc();show('calc')},
+ 'add-pick':el=>{const p=(groups()[+el.dataset.c]||{apostas:[]}).apostas[+el.dataset.i];if(p&&addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))toast('Registada na tua banca',{label:'Ver',fn:()=>show('banca')})},
+ 'add-combo':el=>{const c=groups()[+el.dataset.i],a=c?c.apostas:[];if(!a.length)return;if(!MULTI()){let n=0;for(const p of a){if(addBet({desc:`${p.jogo} – ${p.tip}`,stake:S.stake,odd:p.odd}))n++;else break}if(n)toast(n===1?'Registada na tua banca':`${n} apostas registadas`,{label:'Ver',fn:()=>show('banca')});return}if(addBet({desc:(c.nome||'Múltipla')+': '+a.map(p=>p.jogo).join(' + '),stake:S.stake,odd:a.reduce((x,p)=>x*Number(p.odd),1)}))toast('Múltipla registada',{label:'Ver',fn:()=>show('banca')})},
+ 'calc-today':el=>{useToday(+el.dataset.i);S.calc.tab='ganhos';S.calc.mode=MULTI()?'multi':'simples';S.calc.stake=String(S.stake);persist();renderCalc();show('calc')},
  'calc-use-today':()=>{useToday();persist();renderLines();calcOut()},
  'calc-add':()=>{S.calc.lines.push({odd:'',label:''});persist();renderLines();calcOut();const i=$$('#cLines input[data-k=odd]');if(i.length)i[i.length-1].focus()},
  'calc-del':el=>{S.calc.lines.splice(+el.dataset.i,1);persist();renderLines();calcOut()},
