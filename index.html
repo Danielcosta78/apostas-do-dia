@@ -501,7 +501,7 @@ function toast(msg,action,ms=3200){const t=$('#toast');t.innerHTML='';const s=do
  void t.offsetWidth;t.classList.add('on');clearTimeout(tT);if(ms)tT=setTimeout(()=>t.classList.remove('on'),ms)}
 /* dados */
 let TODAY=null,HIST=[],HIST_ASC=[];const ERR={today:false,hist:false};
-const groups=()=>(TODAY&&Array.isArray(TODAY.combinadas)?TODAY.combinadas.filter(c=>c&&Array.isArray(c.apostas)):TODAY&&Array.isArray(TODAY.apostas)?[{nome:'Combinada 1',apostas:TODAY.apostas}]:[]);
+const groups=()=>(TODAY&&Array.isArray(TODAY.combinadas)?TODAY.combinadas.filter(c=>c&&Array.isArray(c.apostas)&&c.apostas.length):TODAY&&Array.isArray(TODAY.apostas)?[{nome:'Combinada 1',apostas:TODAY.apostas}]:[]);
 const picks=()=>groups().flatMap(c=>c.apostas.map(p=>({...p,combinada:c.nome||''})));
 async function fetchJSON(f){
  try{const r=await fetch(f,{cache:'no-store'});if(!r.ok)throw new Error(r.status);const j=await r.json();try{localStorage.setItem('tdd:c:'+f,JSON.stringify(j))}catch{}return j}
