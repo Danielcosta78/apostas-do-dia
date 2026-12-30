@@ -637,7 +637,7 @@ function renderStats(){
  let cur=0;for(let i=sc.length-1;i>=0&&sc[i].resultado==='acerto';i--)cur++;
  let best=0,run=0;for(const x of sc){if(x.resultado==='acerto'){run++;best=Math.max(best,run)}else run=0}
  const fx=sc.reduce((s,x)=>s+(x.resultado==='acerto'?S.stake*(Number(x.odd)-1):-S.stake),0),roi=sc.length?fx/(S.stake*sc.length)*100:0;
- $('#kpis').innerHTML=[['b','target',pct(rate,0),'Taxa de acerto'],['g','check',`${ok.length}/${sc.length}`,multi?'Múltiplas ganhas':'Acertos / apostas'],['r','x',no,'Falhas'],['y','bolt',cur,multi?'Dias ganhos seguidos':'Acertos seguidos'],['b','star',best,'Melhor sequência'],['g','chart',(roi>=0?'+':'')+pct(roi),`ROI (stake ${money(S.stake)}${multi?' por múltipla':''})`]]
+ $('#kpis').innerHTML=[['b','target',pct(rate,0),'Taxa de acerto'],['g','check',`${ok.length}/${sc.length}`,multi?'Múltiplas ganhas':'Acertos / apostas'],['r','x',no,'Falhas'],['y','bolt',cur,multi?'Múltiplas seguidas':'Acertos seguidos'],['b','star',best,'Melhor sequência'],['g','chart',(roi>=0?'+':'')+pct(roi),`ROI (stake ${money(S.stake)}${multi?' por múltipla':''})`]]
   .map(k=>`<div class="kpi ${k[0]}">${ic(k[1])}<div class="num">${k[2]}</div><span>${k[3]}</span></div>`).join('');
  $$('#simMode button').forEach(b=>b.setAttribute('aria-pressed',S.sim.mode===b.dataset.v));
  const comp=S.sim.mode==='composta';
