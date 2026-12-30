@@ -547,7 +547,7 @@ function comboHtml(c,ci){
  const a=c.apostas,st=S.stake,multi=MULTI(),comb=a.reduce((x,p)=>x*Number(p.odd),1),nome=c.nome||'Combinada '+(ci+1);
  const rows=`<div class="shead" aria-hidden="true"><span></span><span>Jogo e aposta</span><span>Análise</span><span>Odd</span></div>`+a.map((p,i)=>{const o=Number(p.odd),n=Math.max(0,Math.min(5,Number(p.confianca)||0));return `<article class="srow" style="--ac:${ACC[i%3]}">
   <span class="sn">${i+1}</span>
-  <div class="smain"><div class="smeta"><span>${ic('ball')} ${esc(p.liga)}</span><span>${ic('clock')} ${esc(p.hora)}</span></div>
+  <div class="smain"><div class="smeta"><span>${ic('ball')} ${esc(p.liga)}</span>${p.hora?`<span>${ic('clock')} ${esc(p.hora)}</span>`:''}</div>
    <h3>${vsHtml(p.jogo)}</h3>
    <div class="stip"><span>${esc(p.mercado)}:</span><strong>${esc(p.tip)}</strong><span class="stars" role="img" aria-label="Confiança ${n} de 5">${[1,2,3,4,5].map(k=>ic('star','fill '+(k>n?'off':''))).join('')}</span></div></div>
   <p class="sana">${esc(p.analise)}</p>
