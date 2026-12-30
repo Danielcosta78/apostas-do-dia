@@ -1,454 +1,647 @@
 {
   "historico": [
     {
-      "data": "2026-12-29",
-      "jogo": "Casa Pia vs Famalicão",
-      "liga": "Liga Portugal",
-      "odd": 1.33,
-      "placar": "2-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "data": "2026-12-30",
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Crystal Palace vs Bournemouth",
+              "liga": "Premier League",
+              "odd": 1.23,
+              "tip": "Mais de 1.5 golos",
+              "placar": "0-2",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Manchester United vs Sunderland",
+              "liga": "Premier League",
+              "odd": 1.21,
+              "tip": "Mais de 1.5 golos",
+              "placar": "2-0",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Coventry City vs Brentford",
+              "liga": "Championship",
+              "odd": 1.17,
+              "tip": "Mais de 1.5 golos",
+              "placar": "1-3",
+              "resultado": "acerto"
+            }
+          ]
+        },
+        {
+          "nome": "Combinada 2",
+          "apostas": [
+            {
+              "jogo": "Manchester United vs Sunderland",
+              "liga": "Premier League",
+              "tip": "Sunderland Menos de 1.5 golos",
+              "odd": 1.26,
+              "placar": "2-0",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Fulham vs Arsenal",
+              "liga": "Premier League",
+              "tip": "Menos de 3.5 golos",
+              "odd": 1.32,
+              "placar": "1-2",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Estoril Praia vs FC Alverca SAD",
+              "liga": "Liga Portugal",
+              "tip": "Alverca Mais de 0.5 golos",
+              "odd": 1.25,
+              "placar": "1-1",
+              "resultado": "acerto"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-29",
-      "jogo": "Hull City vs Leeds United",
-      "liga": "Premier League",
-      "odd": 1.25,
-      "placar": "0-5",
-      "resultado": "falhou",
-      "tip": "Menos de 3.5 golos"
-    },
-    {
-      "data": "2026-12-29",
-      "jogo": "Birmingham City vs Cardiff City",
-      "liga": "Championship",
-      "odd": 1.09,
-      "placar": "3-4",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Casa Pia vs Famalicão",
+              "liga": "Liga Portugal",
+              "odd": 1.33,
+              "placar": "2-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Hull City vs Leeds United",
+              "liga": "Premier League",
+              "odd": 1.25,
+              "placar": "0-5",
+              "resultado": "falhou",
+              "tip": "Menos de 3.5 golos"
+            },
+            {
+              "jogo": "Birmingham City vs Cardiff City",
+              "liga": "Championship",
+              "odd": 1.09,
+              "placar": "3-4",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-28",
-      "jogo": "Marítimo vs Braga",
-      "liga": "Liga Portugal",
-      "odd": 1.22,
-      "placar": "0-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-28",
-      "jogo": "Al Ahly vs Al Ittihad Alexandria",
-      "liga": "Egito",
-      "odd": 1.24,
-      "placar": "3-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-28",
-      "jogo": "Porto vs Nacional",
-      "liga": "Liga Portugal",
-      "odd": 1.09,
-      "placar": "3-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-27",
-      "jogo": "Coventry City vs Chelsea",
-      "liga": "Premier League",
-      "odd": 1.19,
-      "placar": "1-3",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-27",
-      "jogo": "Santa Clara vs Estrela da Amadora",
-      "liga": "Liga Portugal",
-      "odd": 1.31,
-      "placar": "4-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Marítimo vs Braga",
+              "liga": "Liga Portugal",
+              "odd": 1.22,
+              "placar": "0-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Al Ahly vs Al Ittihad Alexandria",
+              "liga": "Egito",
+              "odd": 1.24,
+              "placar": "3-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Porto vs Nacional",
+              "liga": "Liga Portugal",
+              "odd": 1.09,
+              "placar": "3-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-27",
-      "jogo": "Manchester United vs Nottingham Forest",
-      "liga": "Premier League",
-      "odd": 1.19,
-      "placar": "2-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Coventry City vs Chelsea",
+              "liga": "Premier League",
+              "odd": 1.19,
+              "placar": "1-3",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Santa Clara vs Estrela da Amadora",
+              "liga": "Liga Portugal",
+              "odd": 1.31,
+              "placar": "4-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Manchester United vs Nottingham Forest",
+              "liga": "Premier League",
+              "odd": 1.19,
+              "placar": "2-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-26",
-      "jogo": "Tottenham vs Bournemouth",
-      "liga": "Premier League",
-      "odd": 1.21,
-      "placar": "1-0",
-      "resultado": "falhou",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-26",
-      "jogo": "Everton vs Sunderland",
-      "liga": "Premier League",
-      "odd": 1.32,
-      "placar": "0-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-26",
-      "jogo": "West Ham vs Norwich",
-      "liga": "Championship",
-      "odd": 1.18,
-      "placar": "1-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Tottenham vs Bournemouth",
+              "liga": "Premier League",
+              "odd": 1.21,
+              "placar": "1-0",
+              "resultado": "falhou",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Everton vs Sunderland",
+              "liga": "Premier League",
+              "odd": 1.32,
+              "placar": "0-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "West Ham vs Norwich",
+              "liga": "Championship",
+              "odd": 1.18,
+              "placar": "1-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-25",
-      "jogo": "Persepolis vs Chadormalu",
-      "liga": "Liga Irão",
-      "odd": 1.27,
-      "placar": "1-0",
-      "resultado": "falhou",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-25",
-      "jogo": "Al Jazira vs Al Dhafra",
-      "liga": "Liga Emirados Árabes Unidos",
-      "odd": 1.1,
-      "placar": "2-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-24",
-      "jogo": "Göztepe vs Çorum FK",
-      "liga": "Taça da Turquia",
-      "odd": 1.15,
-      "placar": "0-1",
-      "resultado": "falhou",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-24",
-      "jogo": "Trabzonspor vs Sebat Gençlikspor",
-      "liga": "Taça da Turquia",
-      "odd": 1.08,
-      "placar": "4-1",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Persepolis vs Chadormalu",
+              "liga": "Liga Irão",
+              "odd": 1.27,
+              "placar": "1-0",
+              "resultado": "falhou",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Al Jazira vs Al Dhafra",
+              "liga": "Liga Emirados Árabes Unidos",
+              "odd": 1.1,
+              "placar": "2-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-24",
-      "jogo": "Beşiktaş vs Eskişehirspor",
-      "liga": "Taça da Turquia",
-      "odd": 1.08,
-      "placar": "5-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Göztepe vs Çorum FK",
+              "liga": "Taça da Turquia",
+              "odd": 1.15,
+              "placar": "0-1",
+              "resultado": "falhou",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Trabzonspor vs Sebat Gençlikspor",
+              "liga": "Taça da Turquia",
+              "odd": 1.08,
+              "placar": "4-1",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Beşiktaş vs Eskişehirspor",
+              "liga": "Taça da Turquia",
+              "odd": 1.08,
+              "placar": "5-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-23",
-      "jogo": "Galatasaray vs Muşspor",
-      "liga": "Taça da Turquia",
-      "odd": 1.17,
-      "placar": "7-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-23",
-      "jogo": "PAOK vs AEL Larissa",
-      "liga": "Taça da Grécia",
-      "odd": 1.11,
-      "placar": "4-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-23",
-      "jogo": "Al-Ahli vs Al-Nassr",
-      "liga": "Supertaça Saudita",
-      "odd": 1.13,
-      "placar": "1-3",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Galatasaray vs Muşspor",
+              "liga": "Taça da Turquia",
+              "odd": 1.17,
+              "placar": "7-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "PAOK vs AEL Larissa",
+              "liga": "Taça da Grécia",
+              "odd": 1.11,
+              "placar": "4-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Al-Ahli vs Al-Nassr",
+              "liga": "Supertaça Saudita",
+              "odd": 1.13,
+              "placar": "1-3",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-22",
-      "jogo": "Sporting CP vs Estoril Praia",
-      "liga": "Primeira Liga",
-      "odd": 1.1,
-      "placar": "3-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-22",
-      "jogo": "SC Braga vs Académico de Viseu",
-      "liga": "Primeira Liga",
-      "odd": 1.53,
-      "placar": "3-2",
-      "resultado": "acerto",
-      "tip": "Académico de Viseu marca (mais de 0.5 golos)"
-    },
-    {
-      "data": "2026-12-21",
-      "jogo": "Athletic Bilbao vs Real Betis",
-      "liga": "La Liga",
-      "odd": 1.18,
-      "placar": "2-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-21",
-      "jogo": "Chelsea vs Aston Villa",
-      "liga": "Premier League",
-      "odd": 1.16,
-      "placar": "0-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Sporting CP vs Estoril Praia",
+              "liga": "Primeira Liga",
+              "odd": 1.1,
+              "placar": "3-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "SC Braga vs Académico de Viseu",
+              "liga": "Primeira Liga",
+              "odd": 1.53,
+              "placar": "3-2",
+              "resultado": "acerto",
+              "tip": "Académico de Viseu marca (mais de 0.5 golos)"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-21",
-      "jogo": "Rio Ave vs Benfica",
-      "liga": "Primeira Liga",
-      "odd": 1.24,
-      "placar": "2-5",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Athletic Bilbao vs Real Betis",
+              "liga": "La Liga",
+              "odd": 1.18,
+              "placar": "2-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Chelsea vs Aston Villa",
+              "liga": "Premier League",
+              "odd": 1.16,
+              "placar": "0-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Rio Ave vs Benfica",
+              "liga": "Primeira Liga",
+              "odd": 1.24,
+              "placar": "2-5",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-20",
-      "jogo": "Go Ahead Eagles vs Ajax",
-      "liga": "Eredivisie",
-      "odd": 1.09,
-      "placar": "0-0",
-      "resultado": "falhou",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-20",
-      "jogo": "SC Freiburg vs VfB Stuttgart",
-      "liga": "Bundesliga",
-      "odd": 1.17,
-      "placar": "2-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-20",
-      "jogo": "Brighton vs Ipswich Town",
-      "liga": "Premier League",
-      "odd": 1.35,
-      "placar": "4-0",
-      "resultado": "acerto",
-      "tip": "Brighton marca mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-19",
-      "jogo": "FC Barcelona vs Real Sociedad",
-      "liga": "La Liga",
-      "odd": 1.16,
-      "placar": "3-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-19",
-      "jogo": "Bayer Leverkusen vs Eintracht Frankfurt",
-      "liga": "Bundesliga",
-      "odd": 1.2,
-      "placar": "4-1",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Go Ahead Eagles vs Ajax",
+              "liga": "Eredivisie",
+              "odd": 1.09,
+              "placar": "0-0",
+              "resultado": "falhou",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "SC Freiburg vs VfB Stuttgart",
+              "liga": "Bundesliga",
+              "odd": 1.17,
+              "placar": "2-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Brighton vs Ipswich Town",
+              "liga": "Premier League",
+              "odd": 1.35,
+              "placar": "4-0",
+              "resultado": "acerto",
+              "tip": "Brighton marca mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-19",
-      "jogo": "AC Milan vs Como 1907",
-      "liga": "Serie A",
-      "odd": 1.22,
-      "placar": "1-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "FC Barcelona vs Real Sociedad",
+              "liga": "La Liga",
+              "odd": 1.16,
+              "placar": "3-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Bayer Leverkusen vs Eintracht Frankfurt",
+              "liga": "Bundesliga",
+              "odd": 1.2,
+              "placar": "4-1",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "AC Milan vs Como 1907",
+              "liga": "Serie A",
+              "odd": 1.22,
+              "placar": "1-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-18",
-      "jogo": "Telstar vs Willem II",
-      "liga": "Eredivisie",
-      "odd": 1.19,
-      "placar": "2-0",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-18",
-      "jogo": "Lecce vs Inter",
-      "liga": "Serie A",
-      "odd": 1.12,
-      "placar": "1-5",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-18",
-      "jogo": "Bayern München vs Werder Bremen",
-      "liga": "Bundesliga",
-      "odd": 1.23,
-      "placar": "2-0",
-      "resultado": "acerto",
-      "tip": "Bayern marca mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-17",
-      "jogo": "AS Monaco vs Lincoln Red Imps",
-      "liga": "Liga Conferência UEFA",
-      "odd": 1.16,
-      "placar": "6-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-17",
-      "jogo": "Real Ávila vs Real Madrid",
-      "liga": "Copa del Rey",
-      "odd": 1.11,
-      "placar": "1-3",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Telstar vs Willem II",
+              "liga": "Eredivisie",
+              "odd": 1.19,
+              "placar": "2-0",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Lecce vs Inter",
+              "liga": "Serie A",
+              "odd": 1.12,
+              "placar": "1-5",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Bayern München vs Werder Bremen",
+              "liga": "Bundesliga",
+              "odd": 1.23,
+              "placar": "2-0",
+              "resultado": "acerto",
+              "tip": "Bayern marca mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-17",
-      "jogo": "Benfica vs Tondela",
-      "liga": "Taça de Portugal",
-      "odd": 1.32,
-      "placar": "3-1",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "AS Monaco vs Lincoln Red Imps",
+              "liga": "Liga Conferência UEFA",
+              "odd": 1.16,
+              "placar": "6-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Real Ávila vs Real Madrid",
+              "liga": "Copa del Rey",
+              "odd": 1.11,
+              "placar": "1-3",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Benfica vs Tondela",
+              "liga": "Taça de Portugal",
+              "odd": 1.32,
+              "placar": "3-1",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-16",
-      "jogo": "PSV Eindhoven vs Vitesse",
-      "liga": "Taça KNVB",
-      "odd": 1.17,
-      "placar": "3-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-16",
-      "jogo": "Sporting CP vs Atlético CP",
-      "liga": "Taça de Portugal",
-      "odd": 1.28,
-      "placar": "7-1",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-16",
-      "jogo": "Liverpool vs Bournemouth",
-      "liga": "EFL Cup",
-      "odd": 1.16,
-      "placar": "4-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-15",
-      "jogo": "Manchester City vs Bradford City",
-      "liga": "EFL Cup",
-      "odd": 1.23,
-      "placar": "5-0",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
-    },
-    {
-      "data": "2026-12-15",
-      "jogo": "Real Zaragoza vs Barcelona",
-      "liga": "Copa del Rey",
-      "odd": 1.16,
-      "placar": "0-3",
-      "resultado": "acerto",
-      "tip": "Mais de 2.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "PSV Eindhoven vs Vitesse",
+              "liga": "Taça KNVB",
+              "odd": 1.17,
+              "placar": "3-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Sporting CP vs Atlético CP",
+              "liga": "Taça de Portugal",
+              "odd": 1.28,
+              "placar": "7-1",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Liverpool vs Bournemouth",
+              "liga": "EFL Cup",
+              "odd": 1.16,
+              "placar": "4-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-15",
-      "jogo": "Bolonha vs US Palermo",
-      "liga": "Taça de Itália",
-      "odd": 1.23,
-      "placar": "1-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Manchester City vs Bradford City",
+              "liga": "EFL Cup",
+              "odd": 1.23,
+              "placar": "5-0",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Real Zaragoza vs Barcelona",
+              "liga": "Copa del Rey",
+              "odd": 1.16,
+              "placar": "0-3",
+              "resultado": "acerto",
+              "tip": "Mais de 2.5 golos"
+            },
+            {
+              "jogo": "Bolonha vs US Palermo",
+              "liga": "Taça de Itália",
+              "odd": 1.23,
+              "placar": "1-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-14",
-      "jogo": "Juventus vs Monza",
-      "liga": "Serie A",
-      "odd": 1.2,
-      "placar": "1-2",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-14",
-      "jogo": "Espanyol vs Celta de Vigo",
-      "liga": "La Liga",
-      "odd": 1.6,
-      "placar": "1-1",
-      "resultado": "acerto",
-      "tip": "Menos de 2.5 golos"
-    },
-    {
-      "data": "2026-12-14",
-      "jogo": "Hull City vs Tottenham",
-      "liga": "Premier League",
-      "odd": 1.3,
-      "placar": "2-0",
-      "resultado": "acerto",
-      "tip": "Menos de 3.5 golos"
-    },
-    {
-      "data": "2026-12-13",
-      "jogo": "Arsenal vs Bournemouth",
-      "liga": "Premier League",
-      "odd": 1.23,
-      "placar": "4-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-13",
-      "jogo": "Hoffenheim vs Bayern München",
-      "liga": "Bundesliga",
-      "odd": 1.4,
-      "placar": "3-1",
-      "resultado": "acerto",
-      "tip": "Menos de 4.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Juventus vs Monza",
+              "liga": "Serie A",
+              "odd": 1.2,
+              "placar": "1-2",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Espanyol vs Celta de Vigo",
+              "liga": "La Liga",
+              "odd": 1.6,
+              "placar": "1-1",
+              "resultado": "acerto",
+              "tip": "Menos de 2.5 golos"
+            },
+            {
+              "jogo": "Hull City vs Tottenham",
+              "liga": "Premier League",
+              "odd": 1.3,
+              "placar": "2-0",
+              "resultado": "acerto",
+              "tip": "Menos de 3.5 golos"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-13",
-      "jogo": "Ajax vs Cambuur",
-      "liga": "Eredivisie",
-      "odd": 1.35,
-      "placar": "2-1",
-      "resultado": "acerto",
-      "tip": "Cambuur marca"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Arsenal vs Bournemouth",
+              "liga": "Premier League",
+              "odd": 1.23,
+              "placar": "4-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            },
+            {
+              "jogo": "Hoffenheim vs Bayern München",
+              "liga": "Bundesliga",
+              "odd": 1.4,
+              "placar": "3-1",
+              "resultado": "acerto",
+              "tip": "Menos de 4.5 golos"
+            },
+            {
+              "jogo": "Ajax vs Cambuur",
+              "liga": "Eredivisie",
+              "odd": 1.35,
+              "placar": "2-1",
+              "resultado": "acerto",
+              "tip": "Cambuur marca"
+            }
+          ]
+        }
+      ]
     },
     {
       "data": "2026-12-12",
-      "jogo": "Carabobo vs Deportivo Táchira",
-      "liga": "Liga Venezuela",
-      "odd": 1.33,
-      "placar": "1-1",
-      "resultado": "acerto",
-      "tip": "Mais de 1.5 golos"
+      "combinadas": [
+        {
+          "nome": "Combinada 1",
+          "apostas": [
+            {
+              "jogo": "Carabobo vs Deportivo Táchira",
+              "liga": "Liga Venezuela",
+              "odd": 1.33,
+              "placar": "1-1",
+              "resultado": "acerto",
+              "tip": "Mais de 1.5 golos"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
