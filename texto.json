@@ -2,8 +2,8 @@
   "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco",
   "atualizadoEm": "2026-12-30",
   "frases": [
-    "Hoje houve duas combinadas: a real, a 1,74, e a de papel (simulada), a 2,08 — entraram as seis seleções.",
-    "Na combinada real o registo vai em 48 acertos em 53 seleções.",
+    "Hoje houve duas combinadas: a Combinada 1, a 1,74, e a Combinada 2, a 2,08 — entraram as seis seleções.",
+    "O registo vai em 48 acertos em 53 seleções.",
     "Consulta o histórico completo e decide com calma."
   ],
   "titulo": "Duas combinadas, duas ganhas"

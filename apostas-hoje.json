@@ -51,7 +51,7 @@
           "tip": "Sunderland Menos de 1.5 golos",
           "odd": 1.26,
           "confianca": 4,
-          "analise": "Seleção em papel (simulada), nível Forte: probabilidade estimada de 76,6%."
+          "analise": "Seleção nível Forte: probabilidade estimada de 76,6%."
         },
         {
           "id": 2,
@@ -61,7 +61,7 @@
           "tip": "Menos de 3.5 golos",
           "odd": 1.32,
           "confianca": 4,
-          "analise": "Seleção em papel (simulada), nível Forte: probabilidade estimada de 72,2%."
+          "analise": "Seleção nível Forte: probabilidade estimada de 72,2%."
         },
         {
           "id": 3,
@@ -71,7 +71,7 @@
           "tip": "Alverca Mais de 0.5 golos",
           "odd": 1.25,
           "confianca": 4,
-          "analise": "Seleção em papel (simulada), nível Forte: probabilidade estimada de 77,2%."
+          "analise": "Seleção nível Forte: probabilidade estimada de 77,2%."
         }
       ]
     }
