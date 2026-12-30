@@ -1,6 +1,33 @@
 {
   "historico": [
     {
+      "data": "2026-12-29",
+      "jogo": "Casa Pia vs Famalicão",
+      "liga": "Liga Portugal",
+      "odd": 1.33,
+      "placar": "2-2",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
+      "data": "2026-12-29",
+      "jogo": "Hull City vs Leeds United",
+      "liga": "Premier League",
+      "odd": 1.25,
+      "placar": "0-5",
+      "resultado": "falhou",
+      "tip": "Menos de 3.5 golos"
+    },
+    {
+      "data": "2026-12-29",
+      "jogo": "Birmingham City vs Cardiff City",
+      "liga": "Championship",
+      "odd": 1.09,
+      "placar": "3-4",
+      "resultado": "acerto",
+      "tip": "Mais de 1.5 golos"
+    },
+    {
       "data": "2026-12-28",
       "jogo": "Marítimo vs Braga",
       "liga": "Liga Portugal",
@@ -422,24 +449,6 @@
       "placar": "1-1",
       "resultado": "acerto",
       "tip": "Mais de 1.5 golos"
-    },
-    {
-      "data": "2026-12-12",
-      "jogo": "Rosario Central vs River Plate",
-      "liga": "Liga Argentina",
-      "odd": 1.55,
-      "placar": "0-0",
-      "resultado": "acerto",
-      "tip": "Menos de 2.5 golos"
-    },
-    {
-      "data": "2026-12-12",
-      "jogo": "Delfin SC vs Tecnico Universitario",
-      "liga": "Liga Equador",
-      "odd": 2.15,
-      "placar": "1-0",
-      "resultado": "acerto",
-      "tip": "Menos de 2.5 golos"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco",
-  "atualizadoEm": "2026-12-29",
+  "atualizadoEm": "2026-12-30",
   "frases": [
-    "Hoje as escolhas são Casa Pia-Famalicão, Hull City-Leeds e Birmingham-Cardiff.",
-    "Ontem entraram as três seleções e o registo vai em 45 acertos em 49.",
-    "Vê o histórico completo antes de decidires qualquer coisa."
+    "Hoje são Crystal Palace-Bournemouth, Manchester United-Sunderland e Coventry-Brentford.",
+    "O registo vai em 45 acertos em 50 seleções.",
+    "Consulta o histórico completo e decide com calma."
   ],
-  "titulo": "Três jogos para esta noite"
+  "titulo": "Três jogos às 19:30"
 }

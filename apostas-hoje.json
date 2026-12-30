@@ -1,39 +1,39 @@
 {
   "apostas": [
     {
-      "analise": "Probabilidade estimada de 81% para pelo menos dois golos.",
-      "confianca": 4,
-      "hora": "18:45",
+      "analise": "Probabilidade estimada de 90% para pelo menos dois golos.",
+      "confianca": 5,
+      "hora": "19:30",
       "id": 1,
-      "jogo": "Casa Pia vs Famalicão",
-      "liga": "Liga Portugal",
+      "jogo": "Crystal Palace vs Bournemouth",
+      "liga": "Premier League",
       "mercado": "Total de golos",
-      "odd": 1.33,
+      "odd": 1.23,
       "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada de 88% para no máximo três golos.",
+      "analise": "Probabilidade estimada de 86% para pelo menos dois golos.",
       "confianca": 4,
       "hora": "19:30",
       "id": 2,
-      "jogo": "Hull City vs Leeds United",
+      "jogo": "Manchester United vs Sunderland",
       "liga": "Premier League",
       "mercado": "Total de golos",
-      "odd": 1.25,
-      "tip": "Menos de 3.5 golos"
+      "odd": 1.21,
+      "tip": "Mais de 1.5 golos"
     },
     {
-      "analise": "Probabilidade estimada de 87% para pelo menos dois golos.",
+      "analise": "Probabilidade estimada de 83% para pelo menos dois golos.",
       "confianca": 4,
-      "hora": "20:00",
+      "hora": "19:30",
       "id": 3,
-      "jogo": "Birmingham City vs Cardiff City",
+      "jogo": "Coventry City vs Brentford",
       "liga": "Championship",
       "mercado": "Total de golos",
-      "odd": 1.09,
+      "odd": 1.17,
       "tip": "Mais de 1.5 golos"
     }
   ],
-  "atualizadoEm": "2026-12-29",
-  "data": "2026-12-29"
+  "atualizadoEm": "2026-12-30",
+  "data": "2026-12-30"
 }
