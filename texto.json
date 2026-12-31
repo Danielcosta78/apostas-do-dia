@@ -1,10 +1,10 @@
 {
   "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco",
-  "atualizadoEm": "2026-12-30",
+  "atualizadoEm": "2026-12-31",
   "frases": [
-    "Hoje houve duas combinadas: a Combinada 1, a 1,74, e a Combinada 2, a 2,08 — entraram as seis seleções.",
-    "Acertos: Combinada 1 com 48 em 53 seleções e Combinada 2 com 3 em 3 — 51 acertos em 56 no total.",
-    "Consulta o histórico completo e decide com calma."
+    "No último dia do ano há uma combinada nova a 2,48, com quatro seleções entre a Taça de Portugal e a Arábia Saudita.",
+    "Nos acertos registados: Combinada 1 com 41 em 46 seleções e Combinada 2 com 3 em 3 — 44 acertos em 49 no total.",
+    "Vê as seleções de hoje e o histórico antes de decidires."
   ],
-  "titulo": "Duas combinadas, duas ganhas"
+  "titulo": "Último dia do ano, combinada nova"
 }

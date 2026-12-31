@@ -1,77 +1,53 @@
 {
-  "data": "2026-12-30",
-  "atualizadoEm": "2026-12-30",
+  "data": "2026-12-31",
+  "atualizadoEm": "2026-12-31",
   "combinadas": [
-    {
-      "nome": "Combinada 1",
-      "apostas": [
-        {
-          "analise": "Probabilidade estimada de 90% para pelo menos dois golos.",
-          "confianca": 5,
-          "hora": "19:30",
-          "id": 1,
-          "jogo": "Crystal Palace vs Bournemouth",
-          "liga": "Premier League",
-          "mercado": "Total de golos",
-          "odd": 1.23,
-          "tip": "Mais de 1.5 golos"
-        },
-        {
-          "analise": "Probabilidade estimada de 86% para pelo menos dois golos.",
-          "confianca": 4,
-          "hora": "19:30",
-          "id": 2,
-          "jogo": "Manchester United vs Sunderland",
-          "liga": "Premier League",
-          "mercado": "Total de golos",
-          "odd": 1.21,
-          "tip": "Mais de 1.5 golos"
-        },
-        {
-          "analise": "Probabilidade estimada de 83% para pelo menos dois golos.",
-          "confianca": 4,
-          "hora": "19:30",
-          "id": 3,
-          "jogo": "Coventry City vs Brentford",
-          "liga": "Championship",
-          "mercado": "Total de golos",
-          "odd": 1.17,
-          "tip": "Mais de 1.5 golos"
-        }
-      ]
-    },
     {
       "nome": "Combinada 2",
       "apostas": [
         {
           "id": 1,
-          "jogo": "Manchester United vs Sunderland",
-          "liga": "Premier League",
+          "jogo": "FC Felgueiras 1932 vs Estrela Amadora",
+          "liga": "Taça de Portugal",
+          "hora": "11:00",
           "mercado": "Golos fora",
-          "tip": "Sunderland Menos de 1.5 golos",
+          "tip": "Estrela Amadora Mais de 0.5 golos",
           "odd": 1.26,
           "confianca": 4,
-          "analise": "Seleção nível Forte: probabilidade estimada de 76,6%."
+          "analise": "Seleção nível Recurso: probabilidade estimada de 71,6%."
         },
         {
           "id": 2,
-          "jogo": "Fulham vs Arsenal",
-          "liga": "Premier League",
-          "mercado": "Total de golos",
-          "tip": "Menos de 3.5 golos",
-          "odd": 1.32,
-          "confianca": 4,
-          "analise": "Seleção nível Forte: probabilidade estimada de 72,2%."
+          "jogo": "Al-Ittifaq FC vs Al-Fayha FC",
+          "liga": "Saudi Pro League",
+          "hora": "13:10",
+          "mercado": "Golos fora",
+          "tip": "Al-Fayha FC Mais de 0.5 golos",
+          "odd": 1.29,
+          "confianca": 3,
+          "analise": "Seleção nível Recurso: probabilidade estimada de 69,3%."
         },
         {
           "id": 3,
-          "jogo": "Estoril Praia vs FC Alverca SAD",
-          "liga": "Liga Portugal",
+          "jogo": "Al-Kholood vs Al-Hazm",
+          "liga": "Saudi Pro League",
+          "hora": "15:10",
           "mercado": "Golos fora",
-          "tip": "Alverca Mais de 0.5 golos",
-          "odd": 1.25,
+          "tip": "Al-Hazm Mais de 0.5 golos",
+          "odd": 1.27,
           "confianca": 4,
-          "analise": "Seleção nível Forte: probabilidade estimada de 77,2%."
+          "analise": "Seleção nível Recurso: probabilidade estimada de 71,4%."
+        },
+        {
+          "id": 4,
+          "jogo": "Al-Ittihad Club vs Al-Taawoun FC",
+          "liga": "Saudi Pro League",
+          "hora": "17:00",
+          "mercado": "Total de golos",
+          "tip": "Menos de 4.5 golos",
+          "odd": 1.2,
+          "confianca": 4,
+          "analise": "Seleção nível Recurso: probabilidade estimada de 76,3%."
         }
       ]
     }
