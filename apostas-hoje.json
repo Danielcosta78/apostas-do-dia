@@ -3,7 +3,45 @@
   "atualizadoEm": "2027-01-01",
   "combinadas": [
     {
-      "nome": "Combinada",
+      "nome": "Combinada 1",
+      "apostas": [
+        {
+          "id": 1,
+          "jogo": "Bristol City vs West Ham United",
+          "liga": "Championship",
+          "hora": "15:00",
+          "mercado": "Total de golos",
+          "tip": "Mais de 1.5 golos",
+          "odd": 1.25,
+          "confianca": 4,
+          "analise": "Probabilidade estimada de 88% para pelo menos dois golos no jogo."
+        },
+        {
+          "id": 2,
+          "jogo": "Norwich City vs Lincoln City",
+          "liga": "Championship",
+          "hora": "15:00",
+          "mercado": "Hipótese dupla",
+          "tip": "Norwich City ou empate (1X)",
+          "odd": 1.18,
+          "confianca": 4,
+          "analise": "Probabilidade estimada de 85% para o Norwich City não perder."
+        },
+        {
+          "id": 3,
+          "jogo": "Leeds United vs Everton FC",
+          "liga": "Premier League",
+          "hora": "20:00",
+          "mercado": "Hipótese dupla",
+          "tip": "Leeds United ou empate (1X)",
+          "odd": 1.21,
+          "confianca": 5,
+          "analise": "Probabilidade estimada de 90% para o Leeds United não perder."
+        }
+      ]
+    },
+    {
+      "nome": "Combinada 2",
       "apostas": [
         {
           "id": 1,
