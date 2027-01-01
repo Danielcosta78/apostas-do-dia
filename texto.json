@@ -1,10 +1,10 @@
 {
   "_instrucoes": "Para a IA: escrever um texto em pt-PT com base no historico.json ou alguma informação. Só usar números reais, sem prometer ganhos. Substituir as frases e conteúdo quando esta desatualizado ou com varios dias. Deixar as frases vazias esconde o bloco",
-  "atualizadoEm": "2026-12-31",
+  "atualizadoEm": "2027-01-01",
+  "titulo": "Ano novo, combinada nova em Inglaterra",
   "frases": [
-    "No último dia do ano há uma combinada nova a 2,48, com quatro seleções entre a Taça de Portugal e a Arábia Saudita.",
-    "Nos acertos registados: Combinada 1 com 41 em 46 seleções e Combinada 2 com 3 em 3 — 44 acertos em 49 no total.",
-    "Vê as seleções de hoje e o histórico antes de decidires."
-  ],
-  "titulo": "Último dia do ano, combinada nova"
+    "2027 arranca com uma combinada a 2,06, com três seleções do Championship e da Premier League.",
+    "Nos acertos registados: Combinada 1 com 38 em 43 seleções e Combinada 2 com 6 em 7 — 44 acertos em 50 no total.",
+    "Consulta as seleções de hoje e o histórico completo antes de decidires."
+  ]
 }

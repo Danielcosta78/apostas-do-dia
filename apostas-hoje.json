@@ -1,53 +1,42 @@
 {
-  "data": "2026-12-31",
-  "atualizadoEm": "2026-12-31",
+  "data": "2027-01-01",
+  "atualizadoEm": "2027-01-01",
   "combinadas": [
     {
       "nome": "Combinada",
       "apostas": [
         {
           "id": 1,
-          "jogo": "FC Felgueiras 1932 vs Estrela Amadora",
-          "liga": "Taça de Portugal",
-          "hora": "11:00",
-          "mercado": "Golos fora",
-          "tip": "Estrela Amadora Mais de 0.5 golos",
-          "odd": 1.26,
+          "jogo": "Southampton FC vs Cardiff City",
+          "liga": "Championship",
+          "hora": "15:00",
+          "mercado": "Ambas marcam",
+          "tip": "Ambas marcam: Sim",
+          "odd": 1.28,
           "confianca": 4,
-          "analise": "Seleção nível Recurso: probabilidade estimada de 71,6%."
+          "analise": "Seleção nível Forte: probabilidade estimada de 71,8%."
         },
         {
           "id": 2,
-          "jogo": "Al-Ittifaq FC vs Al-Fayha FC",
-          "liga": "Saudi Pro League",
-          "hora": "13:10",
-          "mercado": "Golos fora",
-          "tip": "Al-Fayha FC Mais de 0.5 golos",
-          "odd": 1.29,
+          "jogo": "Middlesbrough FC vs Preston North End",
+          "liga": "Championship",
+          "hora": "15:00",
+          "mercado": "Resultado",
+          "tip": "Vitória do Middlesbrough FC",
+          "odd": 1.31,
           "confianca": 3,
-          "analise": "Seleção nível Recurso: probabilidade estimada de 69,3%."
+          "analise": "Seleção nível Média: probabilidade estimada de 68,8%."
         },
         {
           "id": 3,
-          "jogo": "Al-Kholood vs Al-Hazm",
-          "liga": "Saudi Pro League",
-          "hora": "15:10",
-          "mercado": "Golos fora",
-          "tip": "Al-Hazm Mais de 0.5 golos",
-          "odd": 1.27,
-          "confianca": 4,
-          "analise": "Seleção nível Recurso: probabilidade estimada de 71,4%."
-        },
-        {
-          "id": 4,
-          "jogo": "Al-Ittihad Club vs Al-Taawoun FC",
-          "liga": "Saudi Pro League",
-          "hora": "17:00",
+          "jogo": "Leeds United vs Everton FC",
+          "liga": "Premier League",
+          "hora": "20:00",
           "mercado": "Total de golos",
-          "tip": "Menos de 4.5 golos",
-          "odd": 1.2,
+          "tip": "Menos de 3.5 golos",
+          "odd": 1.23,
           "confianca": 4,
-          "analise": "Seleção nível Recurso: probabilidade estimada de 76,3%."
+          "analise": "Seleção nível Média: probabilidade estimada de 78,0%."
         }
       ]
     }

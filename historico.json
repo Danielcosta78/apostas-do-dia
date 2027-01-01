@@ -1,6 +1,48 @@
 {
   "historico": [
     {
+      "data": "2026-12-31",
+      "combinadas": [
+        {
+          "nome": "Combinada",
+          "apostas": [
+            {
+              "jogo": "FC Felgueiras 1932 vs Estrela Amadora",
+              "liga": "Taça de Portugal",
+              "odd": 1.26,
+              "tip": "Estrela Amadora Mais de 0.5 golos",
+              "placar": "2-0",
+              "resultado": "falhou"
+            },
+            {
+              "jogo": "Al-Ittifaq FC vs Al-Fayha FC",
+              "liga": "Saudi Pro League",
+              "odd": 1.29,
+              "tip": "Al-Fayha FC Mais de 0.5 golos",
+              "placar": "2-1",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Al-Kholood vs Al-Hazm",
+              "liga": "Saudi Pro League",
+              "odd": 1.27,
+              "tip": "Al-Hazm Mais de 0.5 golos",
+              "placar": "1-3",
+              "resultado": "acerto"
+            },
+            {
+              "jogo": "Al-Ittihad Club vs Al-Taawoun FC",
+              "liga": "Saudi Pro League",
+              "odd": 1.2,
+              "tip": "Menos de 4.5 golos",
+              "placar": "2-2",
+              "resultado": "acerto"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-12-30",
       "combinadas": [
         {
@@ -516,40 +558,6 @@
               "liga": "EFL Cup",
               "odd": 1.16,
               "placar": "4-2",
-              "resultado": "acerto",
-              "tip": "Mais de 1.5 golos"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "data": "2026-12-15",
-      "combinadas": [
-        {
-          "nome": "Combinada 1",
-          "apostas": [
-            {
-              "jogo": "Manchester City vs Bradford City",
-              "liga": "EFL Cup",
-              "odd": 1.23,
-              "placar": "5-0",
-              "resultado": "acerto",
-              "tip": "Mais de 2.5 golos"
-            },
-            {
-              "jogo": "Real Zaragoza vs Barcelona",
-              "liga": "Copa del Rey",
-              "odd": 1.16,
-              "placar": "0-3",
-              "resultado": "acerto",
-              "tip": "Mais de 2.5 golos"
-            },
-            {
-              "jogo": "Bolonha vs US Palermo",
-              "liga": "Taça de Itália",
-              "odd": 1.23,
-              "placar": "1-1",
               "resultado": "acerto",
               "tip": "Mais de 1.5 golos"
             }
